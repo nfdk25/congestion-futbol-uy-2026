@@ -39,7 +39,7 @@ Incluye 3.373 registros de minutos por jugador, en todas las competencias, de lo
   <img src="outputs/figures/fig5_efecto_descanso_resultado.png" width="60%" alt="Efecto estimado de jugar con 3 días o menos de descanso sobre la diferencia de gol: intervalos que cruzan el cero.">
 </p>
 
-El carrusel completo para LinkedIn está en [`outputs/carrusel_congestion_futbol_uy_2026.pdf`](outputs/carrusel_congestion_futbol_uy_2026.pdf).
+
 
 ## Preguntas de negocio
 
