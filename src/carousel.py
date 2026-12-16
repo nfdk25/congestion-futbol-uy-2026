@@ -16,7 +16,7 @@ FIG = OUTPUTS / "figures" / "slides"
 OUT = OUTPUTS / "carrusel_congestion_futbol_uy_2026.pdf"
 TOTAL = 10
 TAG = "Congestión de calendario · Fútbol uruguayo 2026"
-AUTHOR = "Néstor Fabián Domínguez · Data Analytics & ML · Fuentes: FBref, RSSSF, Transfermarkt, Sofascore"
+AUTHOR = "Néstor Fabián Domínguez · Data Analytics & ML"
 
 
 def _stats() -> dict:
