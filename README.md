@@ -2,7 +2,8 @@
 
 **¿Cuántas semanas "normales" de entrenamiento tuvo cada club de Primera, y cómo gestionaron la carga los que jugaron copa?**
 
-Análisis de los 405 partidos oficiales (731 apariciones club-partido) de la temporada 2026 de los 16 clubes de Primera División: Campeonato uruguayo, Copa AUF Uruguay, Libertadores y Sudamericana. Incluye 3.373 registros de minutos por jugador, en todas las competencias, de los cuatro clubes con más exigencia.
+Análisis de los 405 partidos oficiales (731 apariciones club-partido) de la temporada 2026 de los 16 clubes de Primera División: Campeonato uruguayo, Copa AUF Uruguay, Libertadores y Sudamericana. 
+Incluye 3.373 registros de minutos por jugador, en todas las competencias, de los cuatro clubes con más exigencia.
 
 > Contexto: mi tesis construye un modelo que estima la carga GPS de cada jugador **a partir de la sesión planificada**, antes de entrenar. Este proyecto mira el paso anterior: cuántos días de entrenamiento deja el calendario para planificar.
 
