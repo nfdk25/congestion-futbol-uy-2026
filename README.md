@@ -27,12 +27,10 @@ Incluye 3.373 registros de minutos por jugador, en todas las competencias, de lo
 
 ## Figuras
 
-  <img src="outputs/figures/fig2_microciclos_por_club.png" width="49%" alt="Porcentaje de intervalos entre partidos por tipo de microciclo, por club.">
+<p align="center">
+  <img src="outputs/figures/fig1_temporada_por_club.png" width="49%" alt="Temporada 2026 por club: cada barra es un partido oficial, coloreada por los días desde el partido anterior.">
+  <img src="outputs/figures/fig3_rotacion_por_descanso.png" width="49%" alt="Jugadores que repiten 60+ minutos según los días de descanso: Torque 1,0 con 3 días o menos contra 7,9 con 6 o más.">
 </p>
-  <img src="outputs/figures/fig4_torque_minutos_por_partido.png" width="49%" alt="Torque: minutos de cada jugador en cada partido de la temporada, con Sudamericana y Copa AUF marcadas.">
-</p>
-
-
 
 ## Preguntas de negocio
 

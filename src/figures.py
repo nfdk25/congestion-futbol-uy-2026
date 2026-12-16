@@ -64,6 +64,15 @@ def _header(fig, title: str, subtitle: str) -> None:
     fig.text(0.04, 1 - 0.63 / h, subtitle, fontsize=11.5, color=TEXT_2, va="top", ha="left")
 
 
+def _check_fit(fig) -> None:
+    """Falla si algún texto de la figura se sale del ancho del lienzo."""
+    r = fig.canvas.get_renderer()
+    W = fig.bbox.width
+    for txt in fig.texts + fig.legends:
+        bb = txt.get_window_extent(r)
+        assert bb.x1 <= W + 1, f"Texto cortado ({bb.x1:.0f} > {W:.0f} px): {txt.get_text()[:60]!r}"
+
+
 def _footer(fig, note: str = "") -> None:
     if SLIDE:
         return
@@ -83,6 +92,7 @@ def _legend_microcycle(fig) -> None:
 def _save(fig, name: str) -> None:
     out = FIG_DIR / "slides" if SLIDE else FIG_DIR
     out.mkdir(parents=True, exist_ok=True)
+    _check_fit(fig)
     fig.savefig(out / name, dpi=DPI)
     plt.close(fig)
 
@@ -114,7 +124,7 @@ def fig_temporada(tm: pd.DataFrame) -> None:
     ax.grid(axis="x", color=GRID, linewidth=0.6)
     ax.set_axisbelow(True)
     _header(fig, "Temporada 2026: cada barra es un partido oficial",
-            "Campeonato uruguayo + Copa AUF + Libertadores/Sudamericana. Clubes ordenados por cantidad de partidos.")
+            "Campeonato uruguayo + Copa AUF + Libertadores/Sudamericana.\nClubes ordenados por cantidad de partidos.")
     _legend_microcycle(fig)
     _footer(fig, "Gris: primer partido de la temporada (sin partido anterior).")
     _save(fig, "fig1_temporada_por_club.png")
@@ -327,7 +337,7 @@ def fig_torque_dos_equipos(pm: pd.DataFrame) -> None:
                Patch(facecolor="#C9DDF6", label="1-59 min"), Patch(facecolor="#EBC3B5", label="1-59 min")]
     fig.legend(handles=handles[:2], loc="upper left", bbox_to_anchor=(0.035, _legend_y(fig)), ncol=2,
                frameon=False, fontsize=10, handlelength=1.2)
-    _header(fig, "Torque: quién jugó cuando Campeonato y Sudamericana estaban a ≤3 días",
+    _header(fig, "Torque: quién jugó en cada cruce a ≤3 días",
             f"Los {len(pairs)} cruces de 2026. Cada par: partido de Sudamericana (Sud.) y el del\n"
             "Campeonato uruguayo (Camp.) más cercano.")
     _footer(fig, "Color claro: entró menos de 60 minutos. Gris: no jugó.")
