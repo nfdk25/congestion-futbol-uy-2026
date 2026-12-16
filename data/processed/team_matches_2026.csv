@@ -1,0 +1,732 @@
+team,opponent,date,kickoff,comp,stage,home_away,gf,ga,venue,notes,away_city,km_trip,altitude_m,result,points,international,match_n,rest_days,days_to_next,microcycle_before,prev_international,prev_km_trip,matches_last7,matches_last28
+Albion FC,Liverpool,2026-02-06,19:00,Liga AUF,Apertura,H,1,2,Estadio Luis Franzini,,,0.0,43,L,0,False,1,,10.0,,,,1.0,1.0
+Albion FC,Cerro,2026-02-16,19:00,Liga AUF,Apertura,H,3,0,Estadio Luis Franzini,,,0.0,43,W,3,False,2,10.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Albion FC,Boston River,2026-02-21,17:00,Liga AUF,Apertura,A,0,0,Estadio Campeones Olímpicos,,,0.0,43,D,1,False,3,5.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,3.0
+Albion FC,Racing,2026-02-28,09:45,Liga AUF,Apertura,H,1,3,Estadio Luis Franzini,,,0.0,43,L,0,False,4,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Albion FC,Progreso,2026-03-07,17:00,Liga AUF,Apertura,A,2,2,Parque Abraham Paladino,,,0.0,43,D,1,False,5,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Albion FC,Peñarol,2026-03-14,20:30,Liga AUF,Apertura,H,0,1,Estadio Centenario,,,0.0,43,L,0,False,6,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Albion FC,Juventud–LP,2026-03-22,10:00,Liga AUF,Apertura,A,1,0,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,7,8.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Albion FC,Wanderers,2026-03-25,14:00,Liga AUF,Apertura,H,2,1,Estadio Luis Franzini,,,0.0,43,W,3,False,8,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Albion FC,Defensor,2026-03-31,19:00,Liga AUF,Apertura,A,1,1,Estadio Luis Franzini,,,0.0,43,D,1,False,9,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Albion FC,Cerro Largo,2026-04-05,10:00,Liga AUF,Apertura,H,2,2,Estadio Luis Franzini,,,0.0,43,D,1,False,10,5.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Albion FC,Torque,2026-04-11,10:00,Liga AUF,Apertura,A,1,0,Estadio Charrúa,,,0.0,43,W,3,False,11,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Albion FC,Central Español,2026-04-17,20:00,Liga AUF,Apertura,H,6,1,Estadio Luis Franzini,,,0.0,43,W,3,False,12,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Albion FC,Maldonado,2026-04-25,15:30,Liga AUF,Apertura,A,2,1,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,13,8.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Albion FC,Nacional,2026-05-03,20:00,Liga AUF,Apertura,H,3,2,Estadio Centenario,,,0.0,43,W,3,False,14,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Albion FC,Danubio,2026-05-09,15:30,Liga AUF,Apertura,A,1,0,Estadio Jardines del Hipódromo,,,0.0,43,W,3,False,15,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Albion FC,Wanderers,2026-05-17,18:00,Liga AUF,Intermedio,H,0,0,Estadio Luis Franzini,,,0.0,43,D,1,False,16,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Albion FC,Nacional,2026-05-23,18:30,Liga AUF,Intermedio,A,0,1,Estadio Gran Parque Central,,,0.0,43,L,0,False,17,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Albion FC,Torque,2026-05-31,10:00,Liga AUF,Intermedio,H,1,2,Estadio Luis Franzini,,,0.0,43,L,0,False,18,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Albion FC,Progreso,2026-06-07,10:00,Liga AUF,Intermedio,A,2,1,Parque Abraham Paladino,,,0.0,43,W,3,False,19,7.0,33.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Albion FC,Maldonado,2026-07-10,19:00,Liga AUF,Intermedio,A,1,1,Estadio Domingo Burgueño Migue,,,0.0,43,D,1,False,20,33.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Albion FC,Juventud–LP,2026-07-17,15:00,Liga AUF,Intermedio,H,0,1,Estadio Luis Franzini,,,0.0,43,L,0,False,21,7.0,15.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Albion FC,Danubio,2026-08-01,12:00,Liga AUF,Intermedio,H,2,2,Estadio Luis Franzini,,,0.0,43,D,1,False,22,15.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Albion FC,Liverpool,2026-08-08,15:00,Liga AUF,Clausura,A,0,1,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,23,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Albion FC,Cerro,2026-08-15,10:00,Liga AUF,Clausura,A,1,2,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,24,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Albion FC,Boston River,2026-08-21,15:30,Liga AUF,Clausura,H,2,3,Estadio Luis Franzini,,,0.0,43,L,0,False,25,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Albion FC,Nacional,2026-08-27,,Copa AUF,Grupo 5,A,0,0,,,,0.0,43,D,1,False,26,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Albion FC,Racing,2026-08-31,15:30,Liga AUF,Clausura,A,0,1,Parque Osvaldo Roberto,,,0.0,43,L,0,False,27,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Albion FC,Progreso,2026-09-03,,Copa AUF,Grupo 5,H,2,1,,,,0.0,43,W,3,False,28,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Albion FC,Progreso,2026-09-07,15:00,Liga AUF,Clausura,H,0,1,Estadio Luis Franzini,,,0.0,43,L,0,False,29,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Albion FC,Peñarol,2026-09-13,19:30,Liga AUF,Clausura,A,1,3,Estadio Centenario,,,0.0,43,L,0,False,30,6.0,3.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Albion FC,River Plate,2026-09-16,,Copa AUF,Grupo 5,H,0,0,,,,0.0,43,D,1,False,31,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Albion FC,Juventud–LP,2026-09-20,10:00,Liga AUF,Clausura,H,1,3,Estadio Luis Franzini,,,0.0,43,L,0,False,32,4.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Albion FC,Wanderers,2026-09-28,20:00,Liga AUF,Clausura,A,1,2,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,33,8.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Albion FC,Defensor,2026-10-03,15:00,Liga AUF,Clausura,H,3,2,Parque Federico Omar Saroldi,,,0.0,43,W,3,False,34,5.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Albion FC,Cerro Largo,2026-10-11,15:00,Liga AUF,Clausura,A,1,0,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,35,8.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Albion FC,Maldonado,2026-10-14,,Copa AUF,Segunda fase,A,1,4,,,,0.0,43,L,0,False,36,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Albion FC,Torque,2026-10-18,10:00,Liga AUF,Clausura,H,2,1,Estadio Luis Franzini,,,0.0,43,W,3,False,37,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Albion FC,Central Español,2026-10-24,10:00,Liga AUF,Clausura,A,3,1,Parque Palermo,,,0.0,43,W,3,False,38,6.0,9.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Albion FC,Maldonado,2026-11-02,20:00,Liga AUF,Clausura,H,0,0,Estadio Luis Franzini,,,0.0,43,D,1,False,39,9.0,12.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Albion FC,Nacional,2026-11-14,20:00,Liga AUF,Clausura,A,1,1,Estadio Gran Parque Central,,,0.0,43,D,1,False,40,12.0,9.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Albion FC,Danubio,2026-11-23,19:30,Liga AUF,Clausura,H,1,1,Estadio Luis Franzini,,,0.0,43,D,1,False,41,9.0,,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Boston River,Nacional,2026-02-08,20:30,Liga AUF,Apertura,H,1,2,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,1,,7.0,,,,1.0,1.0
+Boston River,Danubio,2026-02-15,17:00,Liga AUF,Apertura,A,0,2,Estadio Jardines del Hipódromo,,,0.0,43,L,0,False,2,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Boston River,Albion FC,2026-02-21,17:00,Liga AUF,Apertura,H,0,0,Estadio Campeones Olímpicos,,,0.0,43,D,1,False,3,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,3.0
+Boston River,Cerro,2026-02-27,20:00,Liga AUF,Apertura,A,1,1,Estadio Monumental Luis Trócco,,,0.0,43,D,1,False,4,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Boston River,Racing,2026-03-05,19:00,Sudamericana,First stage,H,1,0,,,,0.0,43,W,3,True,5,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Boston River,Liverpool,2026-03-09,21:30,Liga AUF,Apertura,H,0,1,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,6,4.0,5.0,Microciclo corto (4-5 d),True,0.0,2.0,5.0
+Boston River,Racing,2026-03-14,17:00,Liga AUF,Apertura,H,0,1,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,7,5.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Boston River,Progreso,2026-03-22,16:00,Liga AUF,Apertura,A,1,0,Parque Abraham Paladino,,,0.0,43,W,3,False,8,8.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Boston River,Peñarol,2026-03-25,20:30,Liga AUF,Apertura,H,0,2,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,9,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Boston River,Juventud–LP,2026-03-30,15:00,Liga AUF,Apertura,A,2,1,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,10,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Boston River,Wanderers,2026-04-03,17:00,Liga AUF,Apertura,H,4,1,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,11,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Boston River,São Paulo,2026-04-07,21:30,Sudamericana,Group stage,H,0,1,,,,0.0,43,L,0,True,12,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Boston River,Defensor,2026-04-11,15:30,Liga AUF,Apertura,A,0,2,Estadio Luis Franzini,,,0.0,43,L,0,False,13,4.0,4.0,Microciclo corto (4-5 d),True,0.0,2.0,6.0
+Boston River,Millonarios,2026-04-15,21:00,Sudamericana,Group stage,A,0,1,,,Bogotá,4777.0,2640,L,0,True,14,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Boston River,Cerro Largo,2026-04-20,17:00,Liga AUF,Apertura,H,1,0,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,15,5.0,4.0,Microciclo corto (4-5 d),True,4777.0,2.0,7.0
+Boston River,Torque,2026-04-24,19:30,Liga AUF,Apertura,A,1,4,Estadio Charrúa,,,0.0,43,L,0,False,16,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Boston River,O'Higgins,2026-04-28,22:00,Sudamericana,Group stage,A,0,2,,,Rancagua,1337.0,500,L,0,True,17,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Boston River,Central Español,2026-05-03,12:00,Liga AUF,Apertura,H,2,1,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,18,5.0,4.0,Microciclo corto (4-5 d),True,1337.0,2.0,7.0
+Boston River,Millonarios,2026-05-07,19:00,Sudamericana,Group stage,H,2,4,,,,0.0,43,L,0,True,19,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Boston River,Maldonado,2026-05-11,17:00,Liga AUF,Apertura,A,1,2,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,20,4.0,5.0,Microciclo corto (4-5 d),True,0.0,2.0,7.0
+Boston River,Cerro,2026-05-16,12:00,Liga AUF,Intermedio,H,4,1,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,21,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Boston River,O'Higgins,2026-05-20,19:00,Sudamericana,Group stage,H,3,2,,,,0.0,43,W,3,True,22,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Boston River,Cerro Largo,2026-05-23,15:00,Liga AUF,Intermedio,A,0,3,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,23,3.0,3.0,Recuperar y jugar (≤3 d),True,0.0,2.0,7.0
+Boston River,São Paulo,2026-05-26,19:00,Sudamericana,Group stage,A,0,2,,,São Paulo,1553.0,760,L,0,True,24,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,3.0,7.0
+Boston River,Liverpool,2026-06-01,15:00,Liga AUF,Intermedio,H,0,1,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,25,6.0,6.0,Microciclo completo (≥6 d),True,1553.0,2.0,7.0
+Boston River,Defensor,2026-06-07,18:30,Liga AUF,Intermedio,A,1,1,Estadio Luis Franzini,,,0.0,43,D,1,False,26,6.0,35.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Boston River,Central Español,2026-07-12,15:00,Liga AUF,Intermedio,H,0,0,Estadio Campeones Olímpicos,,,0.0,43,D,1,False,27,35.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Boston River,Peñarol,2026-07-18,16:00,Liga AUF,Intermedio,A,0,3,Estadio Campeón del Siglo,,,0.0,43,L,0,False,28,6.0,15.0,Microciclo completo (≥6 d),False,0.0,2.0,2.0
+Boston River,Racing,2026-08-02,12:00,Liga AUF,Intermedio,A,0,1,Parque Osvaldo Roberto,,,0.0,43,L,0,False,29,15.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Boston River,Nacional,2026-08-09,18:30,Liga AUF,Clausura,A,2,1,Estadio Gran Parque Central,,,0.0,43,W,3,False,30,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Boston River,Danubio,2026-08-14,19:00,Liga AUF,Clausura,H,0,0,Estadio Campeones Olímpicos,,,0.0,43,D,1,False,31,5.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Boston River,Albion FC,2026-08-21,15:30,Liga AUF,Clausura,A,3,2,Estadio Luis Franzini,,,0.0,43,W,3,False,32,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Boston River,Cerro,2026-08-29,14:00,Liga AUF,Clausura,H,1,1,Parque Federico Omar Saroldi,,,0.0,43,D,1,False,33,8.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Boston River,Liverpool,2026-09-02,,Copa AUF,Grupo 6,A,1,0,,,,0.0,43,W,3,False,34,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Boston River,Liverpool,2026-09-06,19:30,Liga AUF,Clausura,A,0,1,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,35,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Boston River,Colón,2026-09-09,,Copa AUF,Grupo 6,H,2,0,,,,0.0,43,W,3,False,36,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Boston River,Racing,2026-09-12,13:00,Liga AUF,Clausura,A,2,3,Parque Osvaldo Roberto,,,0.0,43,L,0,False,37,3.0,7.0,Recuperar y jugar (≤3 d),False,0.0,3.0,6.0
+Boston River,Progreso,2026-09-19,12:00,Liga AUF,Clausura,H,1,2,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,38,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Boston River,Fénix,2026-09-23,,Copa AUF,Grupo 6,H,3,2,,,,0.0,43,W,3,False,39,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Boston River,Peñarol,2026-09-26,18:30,Liga AUF,Clausura,A,1,2,Estadio Centenario,,,0.0,43,L,0,False,40,3.0,8.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Boston River,Juventud–LP,2026-10-04,13:00,Liga AUF,Clausura,H,0,0,Estadio Campeones Olímpicos,,,0.0,43,D,1,False,41,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Boston River,Wanderers,2026-10-10,15:00,Liga AUF,Clausura,A,3,1,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,42,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Boston River,River Plate,2026-10-14,,Copa AUF,Segunda fase,H,0,0,,Boston River won 4-3 pen,,0.0,43,D,1,False,43,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Boston River,Defensor,2026-10-17,16:00,Liga AUF,Clausura,H,1,0,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,44,3.0,8.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Boston River,Cerro Largo,2026-10-25,16:00,Liga AUF,Clausura,A,0,2,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,45,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Boston River,Torque,2026-11-01,13:00,Liga AUF,Clausura,H,1,2,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,46,7.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Boston River,San Carlos,2026-11-04,,Copa AUF,Octavos,A,2,0,,,,0.0,43,W,3,False,47,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Boston River,Torque,2026-11-10,,Copa AUF,Cuartos,H,1,2,,,,0.0,43,L,0,False,48,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Boston River,Central Español,2026-11-14,10:00,Liga AUF,Clausura,A,0,1,Parque Palermo,,,0.0,43,L,0,False,49,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Boston River,Maldonado,2026-11-19,16:30,Liga AUF,Clausura,H,1,0,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,50,5.0,,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Central Español,Progreso,2026-02-07,17:00,Liga AUF,Apertura,A,3,0,Parque Abraham Paladino,,,0.0,43,W,3,False,1,,8.0,,,,1.0,1.0
+Central Español,Peñarol,2026-02-15,20:30,Liga AUF,Apertura,H,2,1,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,2,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Central Español,Juventud–LP,2026-02-22,17:00,Liga AUF,Apertura,A,1,0,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,3,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Central Español,Wanderers,2026-02-28,20:00,Liga AUF,Apertura,H,0,1,Parque Palermo,,,0.0,43,L,0,False,4,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Central Español,Defensor,2026-03-08,20:00,Liga AUF,Apertura,A,0,0,Estadio Luis Franzini,,,0.0,43,D,1,False,5,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Central Español,Cerro Largo,2026-03-15,10:00,Liga AUF,Apertura,H,1,3,Parque Palermo,,,0.0,43,L,0,False,6,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Central Español,Torque,2026-03-21,13:00,Liga AUF,Apertura,A,1,2,Parque Federico Omar Saroldi,,,0.0,43,L,0,False,7,6.0,3.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Central Español,Liverpool,2026-03-24,17:00,Liga AUF,Apertura,A,3,3,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,8,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Central Español,Maldonado,2026-03-30,21:00,Liga AUF,Apertura,H,2,1,Parque Palermo,,,0.0,43,W,3,False,9,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Central Español,Nacional,2026-04-03,20:30,Liga AUF,Apertura,A,1,0,Estadio Gran Parque Central,,,0.0,43,W,3,False,10,4.0,9.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Central Español,Danubio,2026-04-12,10:00,Liga AUF,Apertura,H,2,2,Parque Palermo,,,0.0,43,D,1,False,11,9.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Central Español,Albion FC,2026-04-17,20:00,Liga AUF,Apertura,A,1,6,Estadio Luis Franzini,,,0.0,43,L,0,False,12,5.0,9.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Central Español,Cerro,2026-04-26,10:00,Liga AUF,Apertura,H,3,1,Parque Palermo,,,0.0,43,W,3,False,13,9.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Central Español,Boston River,2026-05-03,12:00,Liga AUF,Apertura,A,1,2,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,14,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Central Español,Racing,2026-05-09,18:30,Liga AUF,Apertura,H,2,0,Parque Palermo,,,0.0,43,W,3,False,15,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Central Español,Defensor,2026-05-17,10:00,Liga AUF,Intermedio,H,2,1,Parque Palermo,,,0.0,43,W,3,False,16,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Central Español,Cerro,2026-05-24,10:00,Liga AUF,Intermedio,A,0,1,Parque Capurro,,,0.0,43,L,0,False,17,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Central Español,Peñarol,2026-06-01,20:00,Liga AUF,Intermedio,A,1,0,Estadio Campeón del Siglo,,,0.0,43,W,3,False,18,8.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Central Español,Racing,2026-06-06,10:00,Liga AUF,Intermedio,H,1,1,Parque Palermo,,,0.0,43,D,1,False,19,5.0,36.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Central Español,Boston River,2026-07-12,15:00,Liga AUF,Intermedio,A,0,0,Estadio Campeones Olímpicos,,,0.0,43,D,1,False,20,36.0,13.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Central Español,Cerro Largo,2026-07-25,15:00,Liga AUF,Intermedio,H,0,1,Parque Palermo,,,0.0,43,L,0,False,21,13.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Central Español,Liverpool,2026-08-02,15:00,Liga AUF,Intermedio,H,0,0,Parque Palermo,,,0.0,43,D,1,False,22,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Central Español,Progreso,2026-08-08,11:00,Liga AUF,Clausura,H,1,0,Parque Palermo,,,0.0,43,W,3,False,23,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Central Español,Peñarol,2026-08-16,18:30,Liga AUF,Clausura,A,1,2,Estadio Campeón del Siglo,,,0.0,43,L,0,False,24,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Central Español,Juventud–LP,2026-08-22,11:00,Liga AUF,Clausura,H,0,1,Parque Palermo,,,0.0,43,L,0,False,25,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Central Español,Wanderers,2026-08-28,19:00,Liga AUF,Clausura,A,0,3,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,26,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Central Español,Juventud–LP,2026-09-02,,Copa AUF,Grupo 4,H,3,0,,,,0.0,43,W,3,False,27,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Central Español,Defensor,2026-09-06,13:00,Liga AUF,Clausura,H,1,1,Parque Palermo,,,0.0,43,D,1,False,28,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Central Español,Racing,2026-09-09,,Copa AUF,Grupo 4,A,4,2,,,,0.0,43,W,3,False,29,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Central Español,Cerro Largo,2026-09-12,20:00,Liga AUF,Clausura,A,0,0,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,30,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,3.0,7.0
+Central Español,Oriental,2026-09-17,,Copa AUF,Grupo 4,H,1,1,,,,0.0,43,D,1,False,31,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Central Español,Torque,2026-09-21,19:30,Liga AUF,Clausura,H,1,4,Parque Palermo,,,0.0,43,L,0,False,32,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Central Español,Liverpool,2026-09-27,11:00,Liga AUF,Clausura,H,1,2,Parque Palermo,,,0.0,43,L,0,False,33,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Central Español,Maldonado,2026-10-03,18:00,Liga AUF,Clausura,A,0,3,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,34,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Central Español,Nacional,2026-10-11,18:30,Liga AUF,Clausura,H,0,1,Estadio Centenario,,,0.0,43,L,0,False,35,8.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Central Español,Danubio,2026-10-15,,Copa AUF,Segunda fase,H,0,6,,,,0.0,43,L,0,False,36,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Central Español,Danubio,2026-10-18,15:00,Liga AUF,Clausura,A,0,1,Estadio Jardines del Hipódromo,,,0.0,43,L,0,False,37,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Central Español,Albion FC,2026-10-24,10:00,Liga AUF,Clausura,H,1,3,Parque Palermo,,,0.0,43,L,0,False,38,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Central Español,Cerro,2026-10-31,13:00,Liga AUF,Clausura,A,2,1,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,39,7.0,14.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Central Español,Boston River,2026-11-14,10:00,Liga AUF,Clausura,H,1,0,Parque Palermo,,,0.0,43,W,3,False,40,14.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Central Español,Racing,2026-11-20,16:30,Liga AUF,Clausura,A,0,1,Parque Osvaldo Roberto,,,0.0,43,L,0,False,41,6.0,,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Cerro,Danubio,2026-02-09,20:00,Liga AUF,Apertura,H,0,1,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,1,,7.0,,,,1.0,1.0
+Cerro,Albion FC,2026-02-16,19:00,Liga AUF,Apertura,A,0,3,Estadio Luis Franzini,,,0.0,43,L,0,False,2,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Cerro,Liverpool,2026-02-20,18:45,Liga AUF,Apertura,H,1,1,Estadio Monumental Luis Trócco,,,0.0,43,D,1,False,3,4.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,3.0
+Cerro,Boston River,2026-02-27,20:00,Liga AUF,Apertura,H,1,1,Estadio Monumental Luis Trócco,,,0.0,43,D,1,False,4,7.0,9.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro,Racing,2026-03-08,09:45,Liga AUF,Apertura,A,0,1,Parque Osvaldo Roberto,,,0.0,43,L,0,False,5,9.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Cerro,Progreso,2026-03-14,10:00,Liga AUF,Apertura,H,0,1,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,6,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Cerro,Peñarol,2026-03-21,19:30,Liga AUF,Apertura,A,1,3,Estadio Campeón del Siglo,,,0.0,43,L,0,False,7,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro,Juventud–LP,2026-03-25,17:00,Liga AUF,Apertura,H,1,0,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,8,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Cerro,Wanderers,2026-03-28,16:00,Liga AUF,Apertura,A,0,3,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,9,3.0,8.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Cerro,Defensor,2026-04-05,15:30,Liga AUF,Apertura,H,1,0,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,10,8.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Cerro,Cerro Largo,2026-04-10,20:00,Liga AUF,Apertura,A,1,1,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,11,5.0,9.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Cerro,Torque,2026-04-19,10:00,Liga AUF,Apertura,H,1,1,Estadio Monumental Luis Trócco,,,0.0,43,D,1,False,12,9.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Cerro,Central Español,2026-04-26,10:00,Liga AUF,Apertura,A,1,3,Parque Palermo,,,0.0,43,L,0,False,13,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro,Maldonado,2026-05-02,15:30,Liga AUF,Apertura,H,0,1,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,14,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Cerro,Nacional,2026-05-10,19:30,Liga AUF,Apertura,A,0,4,Estadio Gran Parque Central,,,0.0,43,L,0,False,15,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro,Boston River,2026-05-16,12:00,Liga AUF,Intermedio,A,1,4,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,16,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Cerro,Central Español,2026-05-24,10:00,Liga AUF,Intermedio,H,1,0,Parque Capurro,,,0.0,43,W,3,False,17,8.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro,Cerro Largo,2026-05-29,19:30,Liga AUF,Intermedio,A,0,2,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,18,5.0,9.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Cerro,Peñarol,2026-06-07,15:00,Liga AUF,Intermedio,H,0,1,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,19,9.0,35.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro,Liverpool,2026-07-12,12:00,Liga AUF,Intermedio,A,2,1,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,20,35.0,14.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Cerro,Racing,2026-07-26,15:00,Liga AUF,Intermedio,H,1,0,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,21,14.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Cerro,Defensor,2026-08-03,19:00,Liga AUF,Intermedio,A,1,2,Estadio Luis Franzini,,,0.0,43,L,0,False,22,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Cerro,Danubio,2026-08-09,11:00,Liga AUF,Clausura,A,1,0,Estadio Jardines del Hipódromo,,,0.0,43,W,3,False,23,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,3.0
+Cerro,Albion FC,2026-08-15,10:00,Liga AUF,Clausura,H,2,1,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,24,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Cerro,Liverpool,2026-08-21,19:00,Liga AUF,Clausura,A,0,4,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,25,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Cerro,Boston River,2026-08-29,14:00,Liga AUF,Clausura,A,1,1,Parque Federico Omar Saroldi,,,0.0,43,D,1,False,26,8.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Cerro,Wanderers,2026-09-01,,Copa AUF,Grupo 3,A,1,1,,,,0.0,43,D,1,False,27,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Cerro,Racing,2026-09-06,10:00,Liga AUF,Clausura,H,1,0,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,28,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Cerro,Cerrito,2026-09-10,,Copa AUF,Grupo 3,H,0,2,,,,0.0,43,L,0,False,29,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Cerro,Progreso,2026-09-13,10:00,Liga AUF,Clausura,A,3,1,Parque Abraham Paladino,,,0.0,43,W,3,False,30,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Cerro,Peñarol,2026-09-19,15:30,Liga AUF,Clausura,H,1,2,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,31,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Cerro,Maldonado,2026-09-23,,Copa AUF,Grupo 3,H,1,2,,,,0.0,43,L,0,False,32,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Cerro,Juventud–LP,2026-09-27,15:00,Liga AUF,Clausura,A,0,0,Estadio Municipal Parque Artig,,,0.0,43,D,1,False,33,4.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Cerro,Wanderers,2026-10-04,16:00,Liga AUF,Clausura,H,0,2,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,34,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Cerro,Defensor,2026-10-10,11:00,Liga AUF,Clausura,A,3,2,Estadio Luis Franzini,,,0.0,43,W,3,False,35,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Cerro,Cerro Largo,2026-10-16,19:00,Liga AUF,Clausura,H,1,1,Estadio Monumental Luis Trócco,,,0.0,43,D,1,False,36,6.0,9.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Cerro,Torque,2026-10-25,13:00,Liga AUF,Clausura,A,1,3,Estadio Luis Franzini,,,0.0,43,L,0,False,37,9.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro,Central Español,2026-10-31,13:00,Liga AUF,Clausura,H,1,2,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,38,6.0,14.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Cerro,Maldonado,2026-11-14,16:30,Liga AUF,Clausura,A,1,0,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,39,14.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Cerro,Nacional,2026-11-20,16:30,Liga AUF,Clausura,H,2,0,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,40,6.0,,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Cerro Largo,Juventud–LP,2026-02-08,09:45,Liga AUF,Apertura,A,1,0,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,1,,5.0,,,,1.0,1.0
+Cerro Largo,Wanderers,2026-02-13,19:00,Liga AUF,Apertura,H,1,2,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,2,5.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,2.0
+Cerro Largo,Defensor,2026-02-20,21:30,Liga AUF,Apertura,A,0,1,Estadio Luis Franzini,,,0.0,43,L,0,False,3,7.0,9.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Cerro Largo,Liverpool,2026-03-01,09:45,Liga AUF,Apertura,A,0,2,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,4,9.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro Largo,Torque,2026-03-09,18:30,Liga AUF,Apertura,H,0,1,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,5,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro Largo,Central Español,2026-03-15,10:00,Liga AUF,Apertura,A,3,1,Parque Palermo,,,0.0,43,W,3,False,6,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Cerro Largo,Maldonado,2026-03-20,18:00,Liga AUF,Apertura,H,3,1,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,7,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Cerro Largo,Nacional,2026-03-24,20:30,Liga AUF,Apertura,A,0,3,Estadio Gran Parque Central,,,0.0,43,L,0,False,8,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Cerro Largo,Danubio,2026-03-30,20:15,Liga AUF,Apertura,H,2,0,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,9,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Cerro Largo,Albion FC,2026-04-05,10:00,Liga AUF,Apertura,A,2,2,Estadio Luis Franzini,,,0.0,43,D,1,False,10,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Cerro Largo,Cerro,2026-04-10,20:00,Liga AUF,Apertura,H,1,1,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,11,5.0,10.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Cerro Largo,Boston River,2026-04-20,17:00,Liga AUF,Apertura,A,0,1,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,12,10.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Cerro Largo,Racing,2026-04-26,15:30,Liga AUF,Apertura,H,0,1,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,13,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Cerro Largo,Progreso,2026-05-03,09:30,Liga AUF,Apertura,A,1,0,Parque Abraham Paladino,,,0.0,43,W,3,False,14,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro Largo,Peñarol,2026-05-11,20:30,Liga AUF,Apertura,H,2,3,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,15,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro Largo,Racing,2026-05-17,15:00,Liga AUF,Intermedio,A,0,1,Parque Osvaldo Roberto,,,0.0,43,L,0,False,16,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Cerro Largo,Boston River,2026-05-23,15:00,Liga AUF,Intermedio,H,3,0,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,17,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Cerro Largo,Cerro,2026-05-29,19:30,Liga AUF,Intermedio,H,2,0,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,18,6.0,10.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Cerro Largo,Liverpool,2026-06-08,19:00,Liga AUF,Intermedio,A,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,19,10.0,35.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro Largo,Defensor,2026-07-13,19:00,Liga AUF,Intermedio,H,1,1,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,20,35.0,12.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Cerro Largo,Central Español,2026-07-25,15:00,Liga AUF,Intermedio,A,1,0,Parque Palermo,,,0.0,43,W,3,False,21,12.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Cerro Largo,Peñarol,2026-08-01,18:30,Liga AUF,Intermedio,A,0,3,Estadio Campeón del Siglo,,,0.0,43,L,0,False,22,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Cerro Largo,Juventud–LP,2026-08-07,19:00,Liga AUF,Clausura,H,1,1,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,23,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Cerro Largo,Wanderers,2026-08-15,19:30,Liga AUF,Clausura,A,1,1,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,24,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro Largo,Defensor,2026-08-22,15:00,Liga AUF,Clausura,H,1,1,Parque Abraham Paladino,,,0.0,43,D,1,False,25,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Cerro Largo,Plaza,2026-08-26,,Copa AUF,Grupo 2,A,1,2,,,,0.0,43,L,0,False,26,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Cerro Largo,Liverpool,2026-08-30,19:00,Liga AUF,Clausura,H,1,1,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,27,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Cerro Largo,Torque,2026-09-04,19:00,Liga AUF,Clausura,A,1,2,Estadio Charrúa,,,0.0,43,L,0,False,28,5.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Cerro Largo,Defensor,2026-09-10,,Copa AUF,Grupo 2,H,1,1,,,,0.0,43,D,1,False,29,6.0,2.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Cerro Largo,Central Español,2026-09-12,20:00,Liga AUF,Clausura,H,0,0,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,30,2.0,7.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Cerro Largo,Maldonado,2026-09-19,18:30,Liga AUF,Clausura,A,0,2,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,31,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Cerro Largo,Nacional,2026-09-26,15:00,Liga AUF,Clausura,H,0,2,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,32,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Cerro Largo,Rentistas,2026-09-30,,Copa AUF,Grupo 2,H,1,0,,,,0.0,43,W,3,False,33,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Cerro Largo,Danubio,2026-10-04,10:00,Liga AUF,Clausura,A,1,2,Estadio Jardines del Hipódromo,,,0.0,43,L,0,False,34,4.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Cerro Largo,Albion FC,2026-10-11,15:00,Liga AUF,Clausura,H,0,1,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,35,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Cerro Largo,Cerro,2026-10-16,19:00,Liga AUF,Clausura,A,1,1,Estadio Monumental Luis Trócco,,,0.0,43,D,1,False,36,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Cerro Largo,Liverpool,2026-10-21,,Copa AUF,Segunda fase,A,0,1,,,,0.0,43,L,0,False,37,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Cerro Largo,Boston River,2026-10-25,16:00,Liga AUF,Clausura,H,2,0,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,38,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Cerro Largo,Racing,2026-10-31,10:00,Liga AUF,Clausura,A,1,3,Parque Osvaldo Roberto,,,0.0,43,L,0,False,39,6.0,12.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Cerro Largo,Progreso,2026-11-12,20:00,Liga AUF,Clausura,H,2,2,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,40,12.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Cerro Largo,Peñarol,2026-11-19,16:30,Liga AUF,Clausura,A,0,3,Estadio Campeón del Siglo,,,0.0,43,L,0,False,41,7.0,,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Danubio,Cerro,2026-02-09,20:00,Liga AUF,Apertura,A,1,0,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,1,,6.0,,,,1.0,1.0
+Danubio,Boston River,2026-02-15,17:00,Liga AUF,Apertura,H,2,0,Estadio Jardines del Hipódromo,,,0.0,43,W,3,False,2,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,2.0
+Danubio,Racing,2026-02-21,09:45,Liga AUF,Apertura,A,0,4,Parque Osvaldo Roberto,,,0.0,43,L,0,False,3,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,3.0
+Danubio,Progreso,2026-02-28,17:00,Liga AUF,Apertura,H,2,2,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,4,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Danubio,Peñarol,2026-03-07,20:30,Liga AUF,Apertura,A,1,1,Estadio Campeón del Siglo,,,0.0,43,D,1,False,5,7.0,9.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Danubio,Juventud–LP,2026-03-16,17:00,Liga AUF,Apertura,H,4,1,Estadio Jardines del Hipódromo,,,0.0,43,W,3,False,6,9.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Danubio,Wanderers,2026-03-21,16:00,Liga AUF,Apertura,A,1,2,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,7,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Danubio,Defensor,2026-03-26,16:00,Liga AUF,Apertura,H,0,0,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,8,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Danubio,Cerro Largo,2026-03-30,20:15,Liga AUF,Apertura,A,0,2,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,9,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Danubio,Torque,2026-04-04,15:30,Liga AUF,Apertura,H,1,1,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,10,5.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Danubio,Central Español,2026-04-12,10:00,Liga AUF,Apertura,A,2,2,Parque Palermo,,,0.0,43,D,1,False,11,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Danubio,Maldonado,2026-04-19,16:00,Liga AUF,Apertura,H,1,1,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,12,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Danubio,Nacional,2026-04-25,19:00,Liga AUF,Apertura,A,2,1,Estadio Gran Parque Central,,,0.0,43,W,3,False,13,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Danubio,Liverpool,2026-05-02,18:30,Liga AUF,Apertura,A,0,3,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,14,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Danubio,Albion FC,2026-05-09,15:30,Liga AUF,Apertura,H,0,1,Estadio Jardines del Hipódromo,,,0.0,43,L,0,False,15,7.0,9.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Danubio,Maldonado,2026-05-18,18:30,Liga AUF,Intermedio,A,1,3,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,16,9.0,12.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Danubio,Progreso,2026-05-30,15:00,Liga AUF,Intermedio,H,1,2,Estadio Jardines del Hipódromo,,,0.0,43,L,0,False,17,12.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Danubio,Wanderers,2026-06-05,19:00,Liga AUF,Intermedio,A,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,18,6.0,30.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Danubio,Juventud–LP,2026-07-05,14:00,Liga AUF,Intermedio,H,1,1,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,19,30.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Danubio,Nacional,2026-07-11,15:00,Liga AUF,Intermedio,H,0,0,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,20,6.0,13.0,Microciclo completo (≥6 d),False,0.0,2.0,2.0
+Danubio,Torque,2026-07-24,19:00,Liga AUF,Intermedio,A,0,1,Estadio Centenario,,,0.0,43,L,0,False,21,13.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Danubio,Albion FC,2026-08-01,12:00,Liga AUF,Intermedio,A,2,2,Estadio Luis Franzini,,,0.0,43,D,1,False,22,8.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Danubio,Cerro,2026-08-09,11:00,Liga AUF,Clausura,H,0,1,Estadio Jardines del Hipódromo,,,0.0,43,L,0,False,23,8.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Danubio,Boston River,2026-08-14,19:00,Liga AUF,Clausura,A,0,0,Estadio Campeones Olímpicos,,,0.0,43,D,1,False,24,5.0,9.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Danubio,Racing,2026-08-23,11:00,Liga AUF,Clausura,H,0,0,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,25,9.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Danubio,Atenas,2026-08-26,,Copa AUF,Grupo 1,H,3,2,,,,0.0,43,W,3,False,26,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Danubio,Progreso,2026-08-29,11:00,Liga AUF,Clausura,A,0,1,Parque Abraham Paladino,,,0.0,43,L,0,False,27,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,3.0,5.0
+Danubio,Torque,2026-09-01,,Copa AUF,Grupo 1,A,0,2,,awarded 2-0; abandoned 90+3' (pitch invasion),,0.0,43,L,0,False,28,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,3.0,6.0
+Danubio,Peñarol,2026-09-05,15:00,Liga AUF,Clausura,H,0,4,Estadio Jardines del Hipódromo,,,0.0,43,L,0,False,29,4.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Danubio,Juventud–LP,2026-09-13,13:00,Liga AUF,Clausura,A,1,1,Estadio Municipal Parque Artig,,,0.0,43,D,1,False,30,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Danubio,Wanderers,2026-09-20,13:00,Liga AUF,Clausura,H,1,1,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,31,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Danubio,Peñarol,2026-09-24,,Copa AUF,Grupo 1,H,1,1,,,,0.0,43,D,1,False,32,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Danubio,Defensor,2026-09-27,18:00,Liga AUF,Clausura,A,0,1,Estadio Luis Franzini,,,0.0,43,L,0,False,33,3.0,7.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Danubio,Cerro Largo,2026-10-04,10:00,Liga AUF,Clausura,H,2,1,Estadio Jardines del Hipódromo,,,0.0,43,W,3,False,34,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Danubio,Torque,2026-10-09,17:00,Liga AUF,Clausura,A,0,1,Estadio Charrúa,,,0.0,43,L,0,False,35,5.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Danubio,Central Español,2026-10-15,,Copa AUF,Segunda fase,A,6,0,,,,0.0,43,W,3,False,36,6.0,3.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Danubio,Central Español,2026-10-18,15:00,Liga AUF,Clausura,H,1,0,Estadio Jardines del Hipódromo,,,0.0,43,W,3,False,37,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Danubio,Maldonado,2026-10-24,19:00,Liga AUF,Clausura,A,1,2,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,38,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Danubio,Wanderers (Durazno),2026-10-29,,Copa AUF,Octavos,A,3,0,,,,0.0,43,W,3,False,39,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Danubio,Nacional,2026-11-01,16:30,Liga AUF,Clausura,H,1,2,Estadio Jardines del Hipódromo,,,0.0,43,L,0,False,40,3.0,8.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Danubio,Lito,2026-11-09,,Copa AUF,Cuartos,A,1,1,,Danubio won 5-4 pen,,0.0,43,D,1,False,41,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Danubio,Liverpool,2026-11-15,16:30,Liga AUF,Clausura,H,1,2,Estadio Jardines del Hipódromo,,,0.0,43,L,0,False,42,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Danubio,Albion FC,2026-11-23,19:30,Liga AUF,Clausura,A,1,1,Estadio Luis Franzini,,,0.0,43,D,1,False,43,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Danubio,Juventud–LP,2026-11-30,,Copa AUF,Semifinal,H,1,3,,,,0.0,43,L,0,False,44,7.0,,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Defensor,Wanderers,2026-02-06,21:30,Liga AUF,Apertura,A,1,1,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,1,,7.0,,,,1.0,1.0
+Defensor,Liverpool,2026-02-13,21:30,Liga AUF,Apertura,A,2,1,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,2,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Defensor,Cerro Largo,2026-02-20,21:30,Liga AUF,Apertura,H,1,0,Estadio Luis Franzini,,,0.0,43,W,3,False,3,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Defensor,Torque,2026-02-26,20:00,Liga AUF,Apertura,A,0,1,Estadio Charrúa,,,0.0,43,L,0,False,4,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Defensor,Torque,2026-03-03,19:00,Sudamericana,First stage,A,0,1,,,,0.0,43,L,0,True,5,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Defensor,Central Español,2026-03-08,20:00,Liga AUF,Apertura,H,0,0,Estadio Luis Franzini,,,0.0,43,D,1,False,6,5.0,7.0,Microciclo corto (4-5 d),True,0.0,2.0,5.0
+Defensor,Maldonado,2026-03-15,17:00,Liga AUF,Apertura,A,0,1,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,7,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Defensor,Nacional,2026-03-20,21:30,Liga AUF,Apertura,H,2,1,Estadio Luis Franzini,,,0.0,43,W,3,False,8,5.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Defensor,Danubio,2026-03-26,16:00,Liga AUF,Apertura,A,0,0,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,9,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Defensor,Albion FC,2026-03-31,19:00,Liga AUF,Apertura,H,1,1,Estadio Luis Franzini,,,0.0,43,D,1,False,10,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Defensor,Cerro,2026-04-05,15:30,Liga AUF,Apertura,A,0,1,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,11,5.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Defensor,Boston River,2026-04-11,15:30,Liga AUF,Apertura,H,2,0,Estadio Luis Franzini,,,0.0,43,W,3,False,12,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Defensor,Racing,2026-04-18,16:00,Liga AUF,Apertura,A,1,1,Parque Osvaldo Roberto,,,0.0,43,D,1,False,13,7.0,9.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Defensor,Progreso,2026-04-27,19:30,Liga AUF,Apertura,H,1,0,Estadio Luis Franzini,,,0.0,43,W,3,False,14,9.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Defensor,Peñarol,2026-05-04,19:30,Liga AUF,Apertura,A,1,1,Estadio Campeón del Siglo,,,0.0,43,D,1,False,15,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Defensor,Juventud–LP,2026-05-10,11:00,Liga AUF,Apertura,H,1,2,Estadio Luis Franzini,,,0.0,43,L,0,False,16,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Defensor,Central Español,2026-05-17,10:00,Liga AUF,Intermedio,A,1,2,Parque Palermo,,,0.0,43,L,0,False,17,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Defensor,Peñarol,2026-05-24,18:30,Liga AUF,Intermedio,H,0,2,Estadio Luis Franzini,,,0.0,43,L,0,False,18,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Defensor,Racing,2026-05-30,10:00,Liga AUF,Intermedio,A,0,0,Parque Osvaldo Roberto,,,0.0,43,D,1,False,19,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Defensor,Boston River,2026-06-07,18:30,Liga AUF,Intermedio,H,1,1,Estadio Luis Franzini,,,0.0,43,D,1,False,20,8.0,36.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Defensor,Cerro Largo,2026-07-13,19:00,Liga AUF,Intermedio,A,1,1,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,21,36.0,12.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Defensor,Liverpool,2026-07-25,18:00,Liga AUF,Intermedio,H,1,2,Estadio Luis Franzini,,,0.0,43,L,0,False,22,12.0,9.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Defensor,Cerro,2026-08-03,19:00,Liga AUF,Intermedio,H,2,1,Estadio Luis Franzini,,,0.0,43,W,3,False,23,9.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Defensor,Wanderers,2026-08-09,15:00,Liga AUF,Clausura,H,0,1,Estadio Luis Franzini,,,0.0,43,L,0,False,24,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Defensor,Liverpool,2026-08-16,15:00,Liga AUF,Clausura,H,0,4,Estadio Luis Franzini,,,0.0,43,L,0,False,25,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Defensor,Cerro Largo,2026-08-22,15:00,Liga AUF,Clausura,A,1,1,Parque Abraham Paladino,,,0.0,43,D,1,False,26,6.0,3.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Defensor,Rentistas,2026-08-25,,Copa AUF,Grupo 2,H,0,0,,,,0.0,43,D,1,False,27,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Defensor,Torque,2026-08-29,17:00,Liga AUF,Clausura,H,1,3,Estadio Luis Franzini,,,0.0,43,L,0,False,28,4.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Defensor,Central Español,2026-09-06,13:00,Liga AUF,Clausura,A,1,1,Parque Palermo,,,0.0,43,D,1,False,29,8.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Defensor,Cerro Largo,2026-09-10,,Copa AUF,Grupo 2,A,1,1,,,,0.0,43,D,1,False,30,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Defensor,Maldonado,2026-09-13,16:00,Liga AUF,Clausura,H,1,0,Estadio Luis Franzini,,,0.0,43,W,3,False,31,3.0,7.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Defensor,Nacional,2026-09-20,16:30,Liga AUF,Clausura,A,2,3,Estadio Gran Parque Central,,,0.0,43,L,0,False,32,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Defensor,Danubio,2026-09-27,18:00,Liga AUF,Clausura,H,1,0,Estadio Luis Franzini,,,0.0,43,W,3,False,33,7.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Defensor,Plaza,2026-09-30,,Copa AUF,Grupo 2,H,0,1,,,,0.0,43,L,0,False,34,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Defensor,Albion FC,2026-10-03,15:00,Liga AUF,Clausura,A,2,3,Parque Federico Omar Saroldi,,,0.0,43,L,0,False,35,3.0,7.0,Recuperar y jugar (≤3 d),False,0.0,3.0,7.0
+Defensor,Cerro,2026-10-10,11:00,Liga AUF,Clausura,H,2,3,Estadio Luis Franzini,,,0.0,43,L,0,False,36,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Defensor,Boston River,2026-10-17,16:00,Liga AUF,Clausura,A,0,1,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,37,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Defensor,Racing,2026-10-24,16:00,Liga AUF,Clausura,H,3,3,Estadio Luis Franzini,,,0.0,43,D,1,False,38,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Defensor,Progreso,2026-11-01,10:00,Liga AUF,Clausura,A,2,0,Parque Abraham Paladino,,,0.0,43,W,3,False,39,8.0,14.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Defensor,Peñarol,2026-11-15,20:00,Liga AUF,Clausura,H,1,1,Estadio Luis Franzini,,,0.0,43,D,1,False,40,14.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Defensor,Juventud–LP,2026-11-23,16:30,Liga AUF,Clausura,A,1,0,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,41,8.0,,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Juventud–LP,Univ Católica,2026-02-05,21:30,Libertadores,First qualifying stage,H,0,1,,Leg 1 of 2,,0.0,43,L,0,True,1,,3.0,,,,1.0,1.0
+Juventud–LP,Cerro Largo,2026-02-08,09:45,Liga AUF,Apertura,H,0,1,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,2,3.0,4.0,Recuperar y jugar (≤3 d),True,0.0,2.0,2.0
+Juventud–LP,Univ Católica,2026-02-12,19:30,Libertadores,First qualifying stage,A,4,3,,Leg 2 of 2; Juventud–LP won; Juventud–LP won a penalty shoot-out following normal time,Quito,4502.0,2850,W,3,True,3,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,3.0
+Juventud–LP,Torque,2026-02-16,21:30,Liga AUF,Apertura,A,2,2,Estadio Charrúa,,,0.0,43,D,1,False,4,4.0,3.0,Microciclo corto (4-5 d),True,4502.0,2.0,4.0
+Juventud–LP,Guaraní,2026-02-19,19:00,Libertadores,Second qualifying stage,H,0,0,,Leg 1 of 2,,0.0,43,D,1,True,5,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Juventud–LP,Central Español,2026-02-22,17:00,Liga AUF,Apertura,H,0,1,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,6,3.0,4.0,Recuperar y jugar (≤3 d),True,0.0,3.0,6.0
+Juventud–LP,Guaraní,2026-02-26,19:00,Libertadores,Second qualifying stage,A,2,1,,Leg 2 of 2; Juventud–LP won,Asunción,1077.0,90,W,3,True,7,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Juventud–LP,Maldonado,2026-03-02,20:00,Liga AUF,Apertura,A,1,2,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,8,4.0,3.0,Microciclo corto (4-5 d),True,1077.0,2.0,8.0
+Juventud–LP,Ind. Medellín,2026-03-05,21:30,Libertadores,Third qualifying stage,H,1,1,,Leg 1 of 2,,0.0,43,D,1,True,9,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,8.0
+Juventud–LP,Nacional,2026-03-08,17:00,Liga AUF,Apertura,H,3,1,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,10,3.0,4.0,Recuperar y jugar (≤3 d),True,0.0,3.0,8.0
+Juventud–LP,Ind. Medellín,2026-03-12,19:30,Libertadores,Third qualifying stage,A,1,2,,Leg 2 of 2; Ind. Medellín won,Medellín,5007.0,1495,L,0,True,11,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,8.0
+Juventud–LP,Danubio,2026-03-16,17:00,Liga AUF,Apertura,A,1,4,Estadio Jardines del Hipódromo,,,0.0,43,L,0,False,12,4.0,6.0,Microciclo corto (4-5 d),True,5007.0,2.0,8.0
+Juventud–LP,Albion FC,2026-03-22,10:00,Liga AUF,Apertura,H,0,1,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,13,6.0,3.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Juventud–LP,Cerro,2026-03-25,17:00,Liga AUF,Apertura,A,0,1,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,14,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,2.0,8.0
+Juventud–LP,Boston River,2026-03-30,15:00,Liga AUF,Apertura,H,1,2,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,15,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Juventud–LP,Racing,2026-04-04,10:00,Liga AUF,Apertura,A,1,2,Parque Osvaldo Roberto,,,0.0,43,L,0,False,16,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Juventud–LP,Cienciano,2026-04-09,19:00,Sudamericana,Group stage,H,1,1,,,,0.0,43,D,1,True,17,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Juventud–LP,Progreso,2026-04-12,15:30,Liga AUF,Apertura,H,1,0,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,18,3.0,4.0,Recuperar y jugar (≤3 d),True,0.0,2.0,7.0
+Juventud–LP,Atlético Mineiro,2026-04-16,19:00,Sudamericana,Group stage,A,1,2,,,Belo Horizonte,2053.0,852,L,0,True,19,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Juventud–LP,Peñarol,2026-04-20,20:30,Liga AUF,Apertura,A,2,2,Estadio Campeón del Siglo,,,0.0,43,D,1,False,20,4.0,5.0,Microciclo corto (4-5 d),True,2053.0,2.0,7.0
+Juventud–LP,Liverpool,2026-04-25,12:00,Liga AUF,Apertura,H,1,1,Estadio Municipal Parque Artig,,,0.0,43,D,1,False,21,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Juventud–LP,Puerto Cabello,2026-04-29,19:00,Sudamericana,Group stage,H,4,0,,,,0.0,43,W,3,True,22,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Juventud–LP,Wanderers,2026-05-02,12:30,Liga AUF,Apertura,H,2,1,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,23,3.0,3.0,Recuperar y jugar (≤3 d),True,0.0,2.0,7.0
+Juventud–LP,Atlético Mineiro,2026-05-05,19:00,Sudamericana,Group stage,H,2,2,,,,0.0,43,D,1,True,24,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,3.0,8.0
+Juventud–LP,Defensor,2026-05-10,11:00,Liga AUF,Apertura,A,2,1,Estadio Luis Franzini,,,0.0,43,W,3,False,25,5.0,6.0,Microciclo corto (4-5 d),True,0.0,2.0,7.0
+Juventud–LP,Progreso,2026-05-16,15:00,Liga AUF,Intermedio,H,2,0,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,26,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Juventud–LP,Puerto Cabello,2026-05-21,18:00,Sudamericana,Group stage,A,1,1,,,Puerto Cabello,5197.0,5,D,1,True,27,5.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Juventud–LP,Cienciano,2026-05-27,17:00,Sudamericana,Group stage,A,1,1,,,Cusco,2858.0,3399,D,1,True,28,6.0,4.0,Microciclo completo (≥6 d),True,5197.0,2.0,6.0
+Juventud–LP,Wanderers,2026-05-31,15:00,Liga AUF,Intermedio,H,2,5,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,29,4.0,6.0,Microciclo corto (4-5 d),True,2858.0,2.0,6.0
+Juventud–LP,Nacional,2026-06-06,18:30,Liga AUF,Intermedio,A,1,2,Estadio Gran Parque Central,,,0.0,43,L,0,False,30,6.0,29.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Juventud–LP,Danubio,2026-07-05,14:00,Liga AUF,Intermedio,A,1,1,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,31,29.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Juventud–LP,Torque,2026-07-11,10:00,Liga AUF,Intermedio,H,1,3,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,32,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,2.0
+Juventud–LP,Albion FC,2026-07-17,15:00,Liga AUF,Intermedio,A,1,0,Estadio Luis Franzini,,,0.0,43,W,3,False,33,6.0,15.0,Microciclo completo (≥6 d),False,0.0,2.0,3.0
+Juventud–LP,Maldonado,2026-08-01,15:00,Liga AUF,Intermedio,A,0,0,Estadio Domingo Burgueño Migue,,,0.0,43,D,1,False,34,15.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Juventud–LP,Cerro Largo,2026-08-07,19:00,Liga AUF,Clausura,A,1,1,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,35,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Juventud–LP,Torque,2026-08-15,13:00,Liga AUF,Clausura,H,0,1,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,36,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Juventud–LP,Central Español,2026-08-22,11:00,Liga AUF,Clausura,A,1,0,Parque Palermo,,,0.0,43,W,3,False,37,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Juventud–LP,Oriental,2026-08-26,,Copa AUF,Grupo 4,H,1,0,,,,0.0,43,W,3,False,38,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Juventud–LP,Maldonado,2026-08-29,14:00,Liga AUF,Clausura,H,2,0,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,39,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Juventud–LP,Central Español,2026-09-02,,Copa AUF,Grupo 4,A,0,3,,,,0.0,43,L,0,False,40,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Juventud–LP,Nacional,2026-09-06,16:30,Liga AUF,Clausura,A,2,2,Estadio Gran Parque Central,,,0.0,43,D,1,False,41,4.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Juventud–LP,Danubio,2026-09-13,13:00,Liga AUF,Clausura,H,1,1,Estadio Municipal Parque Artig,,,0.0,43,D,1,False,42,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Juventud–LP,Racing,2026-09-17,,Copa AUF,Grupo 4,H,3,0,,,,0.0,43,W,3,False,43,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Juventud–LP,Albion FC,2026-09-20,10:00,Liga AUF,Clausura,A,3,1,Estadio Luis Franzini,,,0.0,43,W,3,False,44,3.0,7.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Juventud–LP,Cerro,2026-09-27,15:00,Liga AUF,Clausura,H,0,0,Estadio Municipal Parque Artig,,,0.0,43,D,1,False,45,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Juventud–LP,Boston River,2026-10-04,13:00,Liga AUF,Clausura,A,0,0,Estadio Campeones Olímpicos,,,0.0,43,D,1,False,46,7.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Juventud–LP,Plaza,2026-10-07,,Copa AUF,Segunda fase,A,1,0,,,,0.0,43,W,3,False,47,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Juventud–LP,Racing,2026-10-11,11:00,Liga AUF,Clausura,H,2,0,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,48,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Juventud–LP,Progreso,2026-10-17,10:00,Liga AUF,Clausura,A,0,2,Parque Abraham Paladino,,,0.0,43,L,0,False,49,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Juventud–LP,Peñarol,2026-10-23,20:00,Liga AUF,Clausura,H,0,0,Estadio Centenario,,,0.0,43,D,1,False,50,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Juventud–LP,Nacional (Florida),2026-10-28,,Copa AUF,Octavos,A,2,0,,,,0.0,43,W,3,False,51,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Juventud–LP,Liverpool,2026-11-01,20:00,Liga AUF,Clausura,A,0,2,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,52,4.0,9.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Juventud–LP,Liverpool,2026-11-10,,Copa AUF,Cuartos,A,1,1,,Juventud won 3-0 pen,,0.0,43,D,1,False,53,9.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Juventud–LP,Wanderers,2026-11-16,20:00,Liga AUF,Clausura,A,1,2,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,54,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Juventud–LP,Defensor,2026-11-23,16:30,Liga AUF,Clausura,H,0,1,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,55,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Juventud–LP,Danubio,2026-11-30,,Copa AUF,Semifinal,A,3,1,,,,0.0,43,W,3,False,56,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Juventud–LP,Nacional,2026-12-05,,Copa AUF,Final,A,0,3,,Estadio Centenario,,0.0,43,L,0,False,57,5.0,,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Liverpool,Albion FC,2026-02-06,19:00,Liga AUF,Apertura,A,2,1,Estadio Luis Franzini,,,0.0,43,W,3,False,1,,7.0,,,,1.0,1.0
+Liverpool,Defensor,2026-02-13,21:30,Liga AUF,Apertura,H,1,2,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,2,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Liverpool,Ind. Medellín,2026-02-17,21:30,Libertadores,Second qualifying stage,H,1,2,,Leg 1 of 2,,0.0,43,L,0,True,3,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,3.0
+Liverpool,Cerro,2026-02-20,18:45,Liga AUF,Apertura,A,1,1,Estadio Monumental Luis Trócco,,,0.0,43,D,1,False,4,3.0,4.0,Recuperar y jugar (≤3 d),True,0.0,2.0,4.0
+Liverpool,Ind. Medellín,2026-02-24,19:30,Libertadores,Second qualifying stage,A,0,0,,Leg 2 of 2; Ind. Medellín won,Medellín,5007.0,1495,D,1,True,5,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Liverpool,Cerro Largo,2026-03-01,09:45,Liga AUF,Apertura,H,2,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,6,5.0,8.0,Microciclo corto (4-5 d),True,5007.0,2.0,6.0
+Liverpool,Boston River,2026-03-09,21:30,Liga AUF,Apertura,A,1,0,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,7,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Liverpool,Torque,2026-03-16,20:00,Liga AUF,Apertura,H,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,8,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Liverpool,Racing,2026-03-21,10:00,Liga AUF,Apertura,A,0,1,Parque Osvaldo Roberto,,,0.0,43,L,0,False,9,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Liverpool,Central Español,2026-03-24,17:00,Liga AUF,Apertura,H,3,3,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,10,3.0,7.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Liverpool,Progreso,2026-03-31,11:00,Liga AUF,Apertura,A,3,3,Parque Abraham Paladino,,,0.0,43,D,1,False,11,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Liverpool,Maldonado,2026-04-05,18:30,Liga AUF,Apertura,H,0,2,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,12,5.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Liverpool,Peñarol,2026-04-13,20:00,Liga AUF,Apertura,A,2,0,Estadio Campeón del Siglo,,,0.0,43,W,3,False,13,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Liverpool,Nacional,2026-04-19,19:30,Liga AUF,Apertura,H,1,3,Estadio Centenario,,,0.0,43,L,0,False,14,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Liverpool,Juventud–LP,2026-04-25,12:00,Liga AUF,Apertura,A,1,1,Estadio Municipal Parque Artig,,,0.0,43,D,1,False,15,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Liverpool,Danubio,2026-05-02,18:30,Liga AUF,Apertura,H,3,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,16,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Liverpool,Wanderers,2026-05-08,19:30,Liga AUF,Apertura,A,0,1,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,17,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Liverpool,Peñarol,2026-05-16,18:30,Liga AUF,Intermedio,A,1,2,Estadio Campeón del Siglo,,,0.0,43,L,0,False,18,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Liverpool,Racing,2026-05-22,19:30,Liga AUF,Intermedio,H,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,19,6.0,10.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Liverpool,Boston River,2026-06-01,15:00,Liga AUF,Intermedio,A,1,0,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,20,10.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Liverpool,Cerro Largo,2026-06-08,19:00,Liga AUF,Intermedio,H,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,21,7.0,34.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Liverpool,Cerro,2026-07-12,12:00,Liga AUF,Intermedio,H,1,2,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,22,34.0,13.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Liverpool,Defensor,2026-07-25,18:00,Liga AUF,Intermedio,A,2,1,Estadio Luis Franzini,,,0.0,43,W,3,False,23,13.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Liverpool,Central Español,2026-08-02,15:00,Liga AUF,Intermedio,A,0,0,Parque Palermo,,,0.0,43,D,1,False,24,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Liverpool,Albion FC,2026-08-08,15:00,Liga AUF,Clausura,H,1,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,25,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Liverpool,Defensor,2026-08-16,15:00,Liga AUF,Clausura,A,4,0,Estadio Luis Franzini,,,0.0,43,W,3,False,26,8.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Liverpool,Cerro,2026-08-21,19:00,Liga AUF,Clausura,H,4,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,27,5.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Liverpool,Fénix,2026-08-27,,Copa AUF,Grupo 6,A,2,0,,,,0.0,43,W,3,False,28,6.0,3.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Liverpool,Cerro Largo,2026-08-30,19:00,Liga AUF,Clausura,A,1,1,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,29,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Liverpool,Boston River,2026-09-02,,Copa AUF,Grupo 6,H,0,1,,,,0.0,43,L,0,False,30,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,3.0,6.0
+Liverpool,Boston River,2026-09-06,19:30,Liga AUF,Clausura,H,1,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,31,4.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Liverpool,Torque,2026-09-14,19:00,Liga AUF,Clausura,A,1,3,Estadio Charrúa,,,0.0,43,L,0,False,32,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Liverpool,Racing,2026-09-20,20:00,Liga AUF,Clausura,H,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,33,6.0,3.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Liverpool,Colón,2026-09-23,,Copa AUF,Grupo 6,H,3,0,,,,0.0,43,W,3,False,34,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Liverpool,Central Español,2026-09-27,11:00,Liga AUF,Clausura,A,2,1,Parque Palermo,,,0.0,43,W,3,False,35,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Liverpool,Progreso,2026-10-03,11:00,Liga AUF,Clausura,H,3,2,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,36,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Liverpool,Maldonado,2026-10-09,20:00,Liga AUF,Clausura,A,1,1,Estadio Domingo Burgueño Migue,,,0.0,43,D,1,False,37,6.0,9.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Liverpool,Peñarol,2026-10-18,18:30,Liga AUF,Clausura,H,1,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,38,9.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Liverpool,Cerro Largo,2026-10-21,,Copa AUF,Segunda fase,H,1,0,,,,0.0,43,W,3,False,39,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Liverpool,Nacional,2026-10-25,19:30,Liga AUF,Clausura,A,1,0,Estadio Gran Parque Central,,,0.0,43,W,3,False,40,4.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Liverpool,Juventud–LP,2026-11-01,20:00,Liga AUF,Clausura,H,2,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,41,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Liverpool,Gladiador,2026-11-05,,Copa AUF,Octavos,A,2,0,,,,0.0,43,W,3,False,42,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Liverpool,Juventud–LP,2026-11-10,,Copa AUF,Cuartos,H,1,1,,Juventud won 3-0 pen,,0.0,43,D,1,False,43,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Liverpool,Danubio,2026-11-15,16:30,Liga AUF,Clausura,A,2,1,Estadio Jardines del Hipódromo,,,0.0,43,W,3,False,44,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Liverpool,Wanderers,2026-11-20,16:30,Liga AUF,Clausura,H,0,2,Estadio Luis Franzini,,,0.0,43,L,0,False,45,5.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Liverpool,Racing,2026-11-27,20:30,Liga AUF,Semi-final,H,2,2,Estadio Domingo Burgueño Migue,Liverpool won a penalty shoot-out following extra time,,0.0,43,D,1,False,46,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Liverpool,Peñarol,2026-12-03,20:00,Liga AUF,Final,H,1,1,Parque Alfredo Víctor Viera,Leg 1 of 2,,0.0,43,D,1,False,47,6.0,3.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Liverpool,Peñarol,2026-12-06,19:00,Liga AUF,Final,A,0,1,Estadio Campeón del Siglo,Leg 2 of 2; Peñarol won,,0.0,43,L,0,False,48,3.0,,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Maldonado,Racing,2026-02-08,17:00,Liga AUF,Apertura,A,4,2,Parque Osvaldo Roberto,,,0.0,43,W,3,False,1,,6.0,,,,1.0,1.0
+Maldonado,Progreso,2026-02-14,17:00,Liga AUF,Apertura,H,2,0,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,2,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,2.0
+Maldonado,Peñarol,2026-02-22,20:30,Liga AUF,Apertura,A,1,2,Estadio Campeón del Siglo,,,0.0,43,L,0,False,3,8.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Maldonado,Juventud–LP,2026-03-02,20:00,Liga AUF,Apertura,H,2,1,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,4,8.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Maldonado,Wanderers,2026-03-06,20:00,Liga AUF,Apertura,A,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,5,4.0,9.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Maldonado,Defensor,2026-03-15,17:00,Liga AUF,Apertura,H,1,0,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,6,9.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Maldonado,Cerro Largo,2026-03-20,18:00,Liga AUF,Apertura,A,1,3,Estadio Municipal Arquitecto A,,,0.0,43,L,0,False,7,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Maldonado,Torque,2026-03-24,14:00,Liga AUF,Apertura,H,1,0,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,8,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Maldonado,Central Español,2026-03-30,21:00,Liga AUF,Apertura,A,1,2,Parque Palermo,,,0.0,43,L,0,False,9,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Maldonado,Liverpool,2026-04-05,18:30,Liga AUF,Apertura,A,2,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,10,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Maldonado,Nacional,2026-04-11,19:00,Liga AUF,Apertura,H,4,2,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,11,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Maldonado,Danubio,2026-04-19,16:00,Liga AUF,Apertura,A,1,1,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,12,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Maldonado,Albion FC,2026-04-25,15:30,Liga AUF,Apertura,H,1,2,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,13,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Maldonado,Cerro,2026-05-02,15:30,Liga AUF,Apertura,A,1,0,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,14,7.0,9.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Maldonado,Boston River,2026-05-11,17:00,Liga AUF,Apertura,H,2,1,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,15,9.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Maldonado,Danubio,2026-05-18,18:30,Liga AUF,Intermedio,H,3,1,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,16,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Maldonado,Wanderers,2026-05-24,15:00,Liga AUF,Intermedio,A,1,1,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,17,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Maldonado,Nacional,2026-05-31,18:30,Liga AUF,Intermedio,H,3,0,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,18,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Maldonado,Torque,2026-06-06,15:00,Liga AUF,Intermedio,A,4,2,Estadio Charrúa,,,0.0,43,W,3,False,19,6.0,34.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Maldonado,Albion FC,2026-07-10,19:00,Liga AUF,Intermedio,H,1,1,Estadio Domingo Burgueño Migue,,,0.0,43,D,1,False,20,34.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Maldonado,Progreso,2026-07-18,12:30,Liga AUF,Intermedio,A,0,1,Parque Abraham Paladino,,,0.0,43,L,0,False,21,8.0,14.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Maldonado,Juventud–LP,2026-08-01,15:00,Liga AUF,Intermedio,H,0,0,Estadio Domingo Burgueño Migue,,,0.0,43,D,1,False,22,14.0,9.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Maldonado,Racing,2026-08-10,19:00,Liga AUF,Clausura,H,2,2,Estadio Domingo Burgueño Migue,,,0.0,43,D,1,False,23,9.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Maldonado,Progreso,2026-08-16,11:00,Liga AUF,Clausura,A,2,0,Parque Abraham Paladino,,,0.0,43,W,3,False,24,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,3.0
+Maldonado,Peñarol,2026-08-22,18:30,Liga AUF,Clausura,H,0,0,Estadio Domingo Burgueño Migue,,,0.0,43,D,1,False,25,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Maldonado,Juventud–LP,2026-08-29,14:00,Liga AUF,Clausura,A,0,2,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,26,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Maldonado,Cerrito,2026-09-02,,Copa AUF,Grupo 3,A,2,0,,,,0.0,43,W,3,False,27,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Maldonado,Wanderers,2026-09-05,18:00,Liga AUF,Clausura,H,2,0,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,28,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Maldonado,Wanderers,2026-09-09,,Copa AUF,Grupo 3,H,4,1,,points awarded to Wanderers (ineligible player),,0.0,43,W,3,False,29,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Maldonado,Defensor,2026-09-13,16:00,Liga AUF,Clausura,A,0,1,Estadio Luis Franzini,,,0.0,43,L,0,False,30,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Maldonado,Cerro Largo,2026-09-19,18:30,Liga AUF,Clausura,H,2,0,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,31,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Maldonado,Cerro,2026-09-23,,Copa AUF,Grupo 3,A,2,1,,,,0.0,43,W,3,False,32,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Maldonado,Torque,2026-09-26,21:30,Liga AUF,Clausura,A,2,0,Estadio Charrúa,,,0.0,43,W,3,False,33,3.0,7.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Maldonado,Central Español,2026-10-03,18:00,Liga AUF,Clausura,H,3,0,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,34,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Maldonado,Liverpool,2026-10-09,20:00,Liga AUF,Clausura,H,1,1,Estadio Domingo Burgueño Migue,,,0.0,43,D,1,False,35,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Maldonado,Albion FC,2026-10-14,,Copa AUF,Segunda fase,H,4,1,,,,0.0,43,W,3,False,36,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Maldonado,Nacional,2026-10-19,20:00,Liga AUF,Clausura,A,2,3,Estadio Gran Parque Central,,,0.0,43,L,0,False,37,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Maldonado,Danubio,2026-10-24,19:00,Liga AUF,Clausura,H,2,1,Estadio Domingo Burgueño Migue,,,0.0,43,W,3,False,38,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Maldonado,Porongos,2026-10-28,,Copa AUF,Octavos,A,4,0,,,,0.0,43,W,3,False,39,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Maldonado,Albion FC,2026-11-02,20:00,Liga AUF,Clausura,A,0,0,Estadio Luis Franzini,,,0.0,43,D,1,False,40,5.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Maldonado,Nacional,2026-11-09,,Copa AUF,Cuartos,H,1,2,,,,0.0,43,L,0,False,41,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Maldonado,Cerro,2026-11-14,16:30,Liga AUF,Clausura,H,0,1,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,42,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Maldonado,Boston River,2026-11-19,16:30,Liga AUF,Clausura,A,0,1,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,43,5.0,,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Nacional,Boston River,2026-02-08,20:30,Liga AUF,Apertura,A,2,1,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,1,,6.0,,,,1.0,1.0
+Nacional,Racing,2026-02-14,20:30,Liga AUF,Apertura,H,1,1,Estadio Gran Parque Central,,,0.0,43,D,1,False,2,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,2.0
+Nacional,Progreso,2026-02-21,20:30,Liga AUF,Apertura,A,1,0,Estadio Municipal Silvestre Oc,,,0.0,43,W,3,False,3,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Nacional,Peñarol,2026-03-01,19:30,Liga AUF,Apertura,H,0,1,Estadio Gran Parque Central,,,0.0,43,L,0,False,4,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Nacional,Juventud–LP,2026-03-08,17:00,Liga AUF,Apertura,A,1,3,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,5,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Nacional,Wanderers,2026-03-13,20:00,Liga AUF,Apertura,H,2,0,Estadio Gran Parque Central,,,0.0,43,W,3,False,6,5.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Nacional,Defensor,2026-03-20,21:30,Liga AUF,Apertura,A,1,2,Estadio Luis Franzini,,,0.0,43,L,0,False,7,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Nacional,Cerro Largo,2026-03-24,20:30,Liga AUF,Apertura,H,3,0,Estadio Gran Parque Central,,,0.0,43,W,3,False,8,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Nacional,Torque,2026-03-28,19:30,Liga AUF,Apertura,A,3,2,Estadio Charrúa,,,0.0,43,W,3,False,9,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Nacional,Central Español,2026-04-03,20:30,Liga AUF,Apertura,H,0,1,Estadio Gran Parque Central,,,0.0,43,L,0,False,10,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Nacional,Coquimbo Unido,2026-04-08,18:00,Libertadores,Group stage,A,1,1,,,Coquimbo,1525.0,30,D,1,True,11,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Nacional,Maldonado,2026-04-11,19:00,Liga AUF,Apertura,A,2,4,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,12,3.0,3.0,Recuperar y jugar (≤3 d),True,1525.0,2.0,6.0
+Nacional,Deportes Tolima,2026-04-14,19:00,Libertadores,Group stage,H,3,1,,,,0.0,43,W,3,True,13,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,3.0,7.0
+Nacional,Liverpool,2026-04-19,19:30,Liga AUF,Apertura,A,3,1,Estadio Centenario,,,0.0,43,W,3,False,14,5.0,6.0,Microciclo corto (4-5 d),True,0.0,2.0,7.0
+Nacional,Danubio,2026-04-25,19:00,Liga AUF,Apertura,H,1,2,Estadio Gran Parque Central,,,0.0,43,L,0,False,15,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Nacional,Universitario,2026-04-29,21:00,Libertadores,Group stage,A,2,4,,,Lima,3292.0,150,L,0,True,16,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Nacional,Albion FC,2026-05-03,20:00,Liga AUF,Apertura,A,2,3,Estadio Centenario,,,0.0,43,L,0,False,17,4.0,3.0,Microciclo corto (4-5 d),True,3292.0,2.0,7.0
+Nacional,Deportes Tolima,2026-05-06,21:00,Libertadores,Group stage,A,0,3,,,Ibagué,4808.0,1285,L,0,True,18,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Nacional,Cerro,2026-05-10,19:30,Liga AUF,Apertura,H,4,0,Estadio Gran Parque Central,,,0.0,43,W,3,False,19,4.0,5.0,Microciclo corto (4-5 d),True,4808.0,2.0,7.0
+Nacional,Torque,2026-05-15,20:00,Liga AUF,Intermedio,A,2,1,Estadio Charrúa,,,0.0,43,W,3,False,20,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Nacional,Universitario,2026-05-20,19:00,Libertadores,Group stage,H,0,0,,,,0.0,43,D,1,True,21,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Nacional,Albion FC,2026-05-23,18:30,Liga AUF,Intermedio,H,1,0,Estadio Gran Parque Central,,,0.0,43,W,3,False,22,3.0,3.0,Recuperar y jugar (≤3 d),True,0.0,2.0,7.0
+Nacional,Coquimbo Unido,2026-05-26,21:30,Libertadores,Group stage,H,1,0,,,,0.0,43,W,3,True,23,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,3.0,8.0
+Nacional,Maldonado,2026-05-31,18:30,Liga AUF,Intermedio,A,0,3,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,24,5.0,6.0,Microciclo corto (4-5 d),True,0.0,2.0,7.0
+Nacional,Juventud–LP,2026-06-06,18:30,Liga AUF,Intermedio,H,2,1,Estadio Gran Parque Central,,,0.0,43,W,3,False,25,6.0,35.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Nacional,Danubio,2026-07-11,15:00,Liga AUF,Intermedio,A,0,0,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,26,35.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Nacional,Wanderers,2026-07-17,19:30,Liga AUF,Intermedio,H,1,2,Estadio Gran Parque Central,,,0.0,43,L,0,False,27,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,2.0
+Nacional,Tigre,2026-07-21,19:00,Sudamericana,Knockout round play-offs,H,0,3,,Leg 1 of 2,,0.0,43,L,0,True,28,4.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,3.0
+Nacional,Tigre,2026-07-28,19:00,Sudamericana,Knockout round play-offs,A,2,1,,Leg 2 of 2; Tigre won,Buenos Aires,225.0,10,W,3,True,29,7.0,5.0,Microciclo completo (≥6 d),True,0.0,1.0,4.0
+Nacional,Progreso,2026-08-02,18:30,Liga AUF,Intermedio,H,2,1,Estadio Gran Parque Central,,,0.0,43,W,3,False,30,5.0,7.0,Microciclo corto (4-5 d),True,225.0,2.0,5.0
+Nacional,Boston River,2026-08-09,18:30,Liga AUF,Clausura,H,1,2,Estadio Gran Parque Central,,,0.0,43,L,0,False,31,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Nacional,Racing,2026-08-15,16:30,Liga AUF,Clausura,A,0,2,Estadio Centenario,,,0.0,43,L,0,False,32,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Nacional,Progreso,2026-08-23,18:30,Liga AUF,Clausura,H,1,0,Estadio Gran Parque Central,,,0.0,43,W,3,False,33,8.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Nacional,Albion FC,2026-08-27,,Copa AUF,Grupo 5,H,0,0,,,,0.0,43,D,1,False,34,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Nacional,Peñarol,2026-08-30,15:30,Liga AUF,Clausura,A,1,0,Estadio Campeón del Siglo,,,0.0,43,W,3,False,35,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Nacional,River Plate,2026-09-03,,Copa AUF,Grupo 5,A,3,2,,,,0.0,43,W,3,False,36,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Nacional,Juventud–LP,2026-09-06,16:30,Liga AUF,Clausura,H,2,2,Estadio Gran Parque Central,,,0.0,43,D,1,False,37,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Nacional,Wanderers,2026-09-12,16:30,Liga AUF,Clausura,A,1,1,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,38,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Nacional,Progreso,2026-09-16,,Copa AUF,Grupo 5,A,1,0,,,,0.0,43,W,3,False,39,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Nacional,Defensor,2026-09-20,16:30,Liga AUF,Clausura,H,3,2,Estadio Gran Parque Central,,,0.0,43,W,3,False,40,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Nacional,Cerro Largo,2026-09-26,15:00,Liga AUF,Clausura,A,2,0,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,41,6.0,9.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Nacional,Torque,2026-10-05,20:00,Liga AUF,Clausura,H,2,0,Estadio Gran Parque Central,,,0.0,43,W,3,False,42,9.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Nacional,Central Español,2026-10-11,18:30,Liga AUF,Clausura,A,1,0,Estadio Centenario,,,0.0,43,W,3,False,43,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Nacional,Rentistas,2026-10-15,,Copa AUF,Segunda fase,H,3,0,,,,0.0,43,W,3,False,44,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Nacional,Maldonado,2026-10-19,20:00,Liga AUF,Clausura,H,3,2,Estadio Gran Parque Central,,,0.0,43,W,3,False,45,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Nacional,Liverpool,2026-10-25,19:30,Liga AUF,Clausura,H,0,1,Estadio Gran Parque Central,,,0.0,43,L,0,False,46,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Nacional,Danubio,2026-11-01,16:30,Liga AUF,Clausura,A,2,1,Estadio Jardines del Hipódromo,,,0.0,43,W,3,False,47,7.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Nacional,Ferro Carril,2026-11-04,,Copa AUF,Octavos,A,2,1,,,,0.0,43,W,3,False,48,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Nacional,Maldonado,2026-11-09,,Copa AUF,Cuartos,A,2,1,,,,0.0,43,W,3,False,49,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Nacional,Albion FC,2026-11-14,20:00,Liga AUF,Clausura,H,1,1,Estadio Gran Parque Central,,,0.0,43,D,1,False,50,5.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Nacional,Cerro,2026-11-20,16:30,Liga AUF,Clausura,A,0,2,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,51,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Nacional,Torque,2026-11-26,,Copa AUF,Semifinal,H,1,0,,in Durazno,,0.0,43,W,3,False,52,6.0,9.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Nacional,Juventud–LP,2026-12-05,,Copa AUF,Final,H,3,0,,Estadio Centenario,,0.0,43,W,3,False,53,9.0,,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Peñarol,Torque,2026-02-07,20:30,Liga AUF,Apertura,H,3,1,Estadio Campeón del Siglo,,,0.0,43,W,3,False,1,,8.0,,,,1.0,1.0
+Peñarol,Central Español,2026-02-15,20:30,Liga AUF,Apertura,A,1,2,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,2,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Peñarol,Maldonado,2026-02-22,20:30,Liga AUF,Apertura,H,2,1,Estadio Campeón del Siglo,,,0.0,43,W,3,False,3,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Peñarol,Nacional,2026-03-01,19:30,Liga AUF,Apertura,A,1,0,Estadio Gran Parque Central,,,0.0,43,W,3,False,4,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Peñarol,Danubio,2026-03-07,20:30,Liga AUF,Apertura,H,1,1,Estadio Campeón del Siglo,,,0.0,43,D,1,False,5,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Peñarol,Albion FC,2026-03-14,20:30,Liga AUF,Apertura,A,1,0,Estadio Centenario,,,0.0,43,W,3,False,6,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Peñarol,Cerro,2026-03-21,19:30,Liga AUF,Apertura,H,3,1,Estadio Campeón del Siglo,,,0.0,43,W,3,False,7,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Peñarol,Boston River,2026-03-25,20:30,Liga AUF,Apertura,A,2,0,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,8,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Peñarol,Racing,2026-03-29,19:30,Liga AUF,Apertura,H,1,2,Estadio Campeón del Siglo,,,0.0,43,L,0,False,9,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Peñarol,Progreso,2026-04-04,19:00,Liga AUF,Apertura,A,2,0,Estadio Centenario,,,0.0,43,W,3,False,10,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Peñarol,Santa Fe,2026-04-09,21:00,Libertadores,Group stage,A,1,1,,,Bogotá,4777.0,2640,D,1,True,11,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Peñarol,Liverpool,2026-04-13,20:00,Liga AUF,Apertura,H,0,2,Estadio Campeón del Siglo,,,0.0,43,L,0,False,12,4.0,3.0,Microciclo corto (4-5 d),True,4777.0,2.0,6.0
+Peñarol,Platense,2026-04-16,21:30,Libertadores,Group stage,H,1,2,,,,0.0,43,L,0,True,13,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Peñarol,Juventud–LP,2026-04-20,20:30,Liga AUF,Apertura,H,2,2,Estadio Campeón del Siglo,,,0.0,43,D,1,False,14,4.0,6.0,Microciclo corto (4-5 d),True,0.0,2.0,7.0
+Peñarol,Wanderers,2026-04-26,19:00,Liga AUF,Apertura,A,0,1,Estadio Centenario,,,0.0,43,L,0,False,15,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Peñarol,Corinthians,2026-04-30,21:00,Libertadores,Group stage,A,0,2,,,São Paulo,1572.0,760,L,0,True,16,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Peñarol,Defensor,2026-05-04,19:30,Liga AUF,Apertura,H,1,1,Estadio Campeón del Siglo,,,0.0,43,D,1,False,17,4.0,3.0,Microciclo corto (4-5 d),True,1572.0,2.0,7.0
+Peñarol,Platense,2026-05-07,19:00,Libertadores,Group stage,A,1,1,,,Buenos Aires,216.0,25,D,1,True,18,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Peñarol,Cerro Largo,2026-05-11,20:30,Liga AUF,Apertura,A,3,2,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,19,4.0,5.0,Microciclo corto (4-5 d),True,216.0,2.0,7.0
+Peñarol,Liverpool,2026-05-16,18:30,Liga AUF,Intermedio,H,2,1,Estadio Campeón del Siglo,,,0.0,43,W,3,False,20,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Peñarol,Corinthians,2026-05-21,21:30,Libertadores,Group stage,H,1,1,,,,0.0,43,D,1,True,21,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Peñarol,Defensor,2026-05-24,18:30,Liga AUF,Intermedio,A,2,0,Estadio Luis Franzini,,,0.0,43,W,3,False,22,3.0,3.0,Recuperar y jugar (≤3 d),True,0.0,2.0,7.0
+Peñarol,Santa Fe,2026-05-27,21:30,Libertadores,Group stage,H,0,1,,,,0.0,43,L,0,True,23,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,3.0,8.0
+Peñarol,Central Español,2026-06-01,20:00,Liga AUF,Intermedio,H,0,1,Estadio Campeón del Siglo,,,0.0,43,L,0,False,24,5.0,6.0,Microciclo corto (4-5 d),True,0.0,2.0,7.0
+Peñarol,Cerro,2026-06-07,15:00,Liga AUF,Intermedio,A,1,0,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,25,6.0,35.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Peñarol,Racing,2026-07-12,18:30,Liga AUF,Intermedio,A,1,1,Estadio Centenario,,,0.0,43,D,1,False,26,35.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Peñarol,Boston River,2026-07-18,16:00,Liga AUF,Intermedio,H,3,0,Estadio Campeón del Siglo,,,0.0,43,W,3,False,27,6.0,14.0,Microciclo completo (≥6 d),False,0.0,2.0,2.0
+Peñarol,Cerro Largo,2026-08-01,18:30,Liga AUF,Intermedio,H,3,0,Estadio Campeón del Siglo,,,0.0,43,W,3,False,28,14.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Peñarol,Wanderers,2026-08-05,20:00,Liga AUF,Intermedio — Final,H,5,1,Estadio Centenario,,,0.0,43,W,3,False,29,4.0,11.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Peñarol,Central Español,2026-08-16,18:30,Liga AUF,Clausura,H,2,1,Estadio Campeón del Siglo,,,0.0,43,W,3,False,30,11.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Peñarol,Maldonado,2026-08-22,18:30,Liga AUF,Clausura,A,0,0,Estadio Domingo Burgueño Migue,,,0.0,43,D,1,False,31,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Peñarol,Torque,2026-08-26,,Copa AUF,Grupo 1,H,1,0,,,,0.0,43,W,3,False,32,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Peñarol,Nacional,2026-08-30,15:30,Liga AUF,Clausura,H,0,1,Estadio Campeón del Siglo,,,0.0,43,L,0,False,33,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Peñarol,Atenas,2026-09-02,,Copa AUF,Grupo 1,A,2,2,,,,0.0,43,D,1,False,34,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Peñarol,Danubio,2026-09-05,15:00,Liga AUF,Clausura,A,4,0,Estadio Jardines del Hipódromo,,,0.0,43,W,3,False,35,3.0,8.0,Recuperar y jugar (≤3 d),False,0.0,3.0,6.0
+Peñarol,Albion FC,2026-09-13,19:30,Liga AUF,Clausura,H,3,1,Estadio Centenario,,,0.0,43,W,3,False,36,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Peñarol,Cerro,2026-09-19,15:30,Liga AUF,Clausura,A,2,1,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,37,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Peñarol,Danubio,2026-09-24,,Copa AUF,Grupo 1,A,1,1,,,,0.0,43,D,1,False,38,5.0,2.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Peñarol,Boston River,2026-09-26,18:30,Liga AUF,Clausura,H,2,1,Estadio Centenario,,,0.0,43,W,3,False,39,2.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Peñarol,Torque,2026-09-30,20:00,Liga AUF,Clausura,A,1,1,Estadio Centenario,,,0.0,43,D,1,False,40,4.0,4.0,Microciclo corto (4-5 d),False,0.0,3.0,6.0
+Peñarol,Racing,2026-10-04,19:30,Liga AUF,Clausura,A,1,0,Estadio Centenario,,,0.0,43,W,3,False,41,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Peñarol,Progreso,2026-10-10,18:30,Liga AUF,Clausura,H,1,1,Estadio Campeón del Siglo,,,0.0,43,D,1,False,42,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Peñarol,Liverpool,2026-10-18,18:30,Liga AUF,Clausura,A,0,1,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,43,8.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Peñarol,Juventud–LP,2026-10-23,20:00,Liga AUF,Clausura,A,0,0,Estadio Centenario,,,0.0,43,D,1,False,44,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Peñarol,Torque,2026-10-27,,Copa AUF,Segunda fase,H,0,2,,,,0.0,43,L,0,False,45,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Peñarol,Wanderers,2026-10-31,16:30,Liga AUF,Clausura,H,1,1,Parque Federico Omar Saroldi,,,0.0,43,D,1,False,46,4.0,15.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Peñarol,Defensor,2026-11-15,20:00,Liga AUF,Clausura,A,1,1,Estadio Luis Franzini,,,0.0,43,D,1,False,47,15.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Peñarol,Cerro Largo,2026-11-19,16:30,Liga AUF,Clausura,H,3,0,Estadio Campeón del Siglo,,,0.0,43,W,3,False,48,4.0,14.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Peñarol,Liverpool,2026-12-03,20:00,Liga AUF,Final,A,1,1,Parque Alfredo Víctor Viera,Leg 1 of 2,,0.0,43,D,1,False,49,14.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Peñarol,Liverpool,2026-12-06,19:00,Liga AUF,Final,H,1,0,Estadio Campeón del Siglo,Leg 2 of 2; Peñarol won,,0.0,43,W,3,False,50,3.0,,Recuperar y jugar (≤3 d),False,0.0,2.0,4.0
+Progreso,Central Español,2026-02-07,17:00,Liga AUF,Apertura,H,0,3,Parque Abraham Paladino,,,0.0,43,L,0,False,1,,7.0,,,,1.0,1.0
+Progreso,Maldonado,2026-02-14,17:00,Liga AUF,Apertura,A,0,2,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,2,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Progreso,Nacional,2026-02-21,20:30,Liga AUF,Apertura,H,0,1,Estadio Municipal Silvestre Oc,,,0.0,43,L,0,False,3,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Progreso,Danubio,2026-02-28,17:00,Liga AUF,Apertura,A,2,2,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,4,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,Albion FC,2026-03-07,17:00,Liga AUF,Apertura,H,2,2,Parque Abraham Paladino,,,0.0,43,D,1,False,5,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,Cerro,2026-03-14,10:00,Liga AUF,Apertura,A,1,0,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,6,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,Boston River,2026-03-22,16:00,Liga AUF,Apertura,H,0,1,Parque Abraham Paladino,,,0.0,43,L,0,False,7,8.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,Racing,2026-03-26,13:00,Liga AUF,Apertura,A,1,1,Parque Osvaldo Roberto,,,0.0,43,D,1,False,8,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Progreso,Liverpool,2026-03-31,11:00,Liga AUF,Apertura,H,3,3,Parque Abraham Paladino,,,0.0,43,D,1,False,9,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Progreso,Peñarol,2026-04-04,19:00,Liga AUF,Apertura,H,0,2,Estadio Centenario,,,0.0,43,L,0,False,10,4.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Progreso,Juventud–LP,2026-04-12,15:30,Liga AUF,Apertura,A,0,1,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,11,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Progreso,Wanderers,2026-04-18,13:00,Liga AUF,Apertura,H,2,1,Parque Abraham Paladino,,,0.0,43,W,3,False,12,6.0,9.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Progreso,Defensor,2026-04-27,19:30,Liga AUF,Apertura,A,0,1,Estadio Luis Franzini,,,0.0,43,L,0,False,13,9.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Progreso,Cerro Largo,2026-05-03,09:30,Liga AUF,Apertura,H,0,1,Parque Abraham Paladino,,,0.0,43,L,0,False,14,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Progreso,Torque,2026-05-10,16:00,Liga AUF,Apertura,A,1,2,Estadio Charrúa,,,0.0,43,L,0,False,15,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,Juventud–LP,2026-05-16,15:00,Liga AUF,Intermedio,A,0,2,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,16,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Progreso,Torque,2026-05-23,10:00,Liga AUF,Intermedio,H,1,2,Parque Abraham Paladino,,,0.0,43,L,0,False,17,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Progreso,Danubio,2026-05-30,15:00,Liga AUF,Intermedio,A,2,1,Estadio Jardines del Hipódromo,,,0.0,43,W,3,False,18,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Progreso,Albion FC,2026-06-07,10:00,Liga AUF,Intermedio,H,1,2,Parque Abraham Paladino,,,0.0,43,L,0,False,19,8.0,34.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,Wanderers,2026-07-11,18:00,Liga AUF,Intermedio,A,0,2,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,20,34.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Progreso,Maldonado,2026-07-18,12:30,Liga AUF,Intermedio,H,1,0,Parque Abraham Paladino,,,0.0,43,W,3,False,21,7.0,15.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Progreso,Nacional,2026-08-02,18:30,Liga AUF,Intermedio,A,1,2,Estadio Gran Parque Central,,,0.0,43,L,0,False,22,15.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Progreso,Central Español,2026-08-08,11:00,Liga AUF,Clausura,A,0,1,Parque Palermo,,,0.0,43,L,0,False,23,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,3.0
+Progreso,Maldonado,2026-08-16,11:00,Liga AUF,Clausura,H,0,2,Parque Abraham Paladino,,,0.0,43,L,0,False,24,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Progreso,Nacional,2026-08-23,18:30,Liga AUF,Clausura,A,0,1,Estadio Gran Parque Central,,,0.0,43,L,0,False,25,7.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,River Plate,2026-08-26,,Copa AUF,Grupo 5,H,0,2,,,,0.0,43,L,0,False,26,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Progreso,Danubio,2026-08-29,11:00,Liga AUF,Clausura,H,1,0,Parque Abraham Paladino,,,0.0,43,W,3,False,27,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,3.0,6.0
+Progreso,Albion FC,2026-09-03,,Copa AUF,Grupo 5,A,1,2,,,,0.0,43,L,0,False,28,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Progreso,Albion FC,2026-09-07,15:00,Liga AUF,Clausura,A,1,0,Estadio Luis Franzini,,,0.0,43,W,3,False,29,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Progreso,Cerro,2026-09-13,10:00,Liga AUF,Clausura,H,1,3,Parque Abraham Paladino,,,0.0,43,L,0,False,30,6.0,3.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Progreso,Nacional,2026-09-16,,Copa AUF,Grupo 5,H,0,1,,,,0.0,43,L,0,False,31,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Progreso,Boston River,2026-09-19,12:00,Liga AUF,Clausura,A,2,1,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,32,3.0,7.0,Recuperar y jugar (≤3 d),False,0.0,3.0,8.0
+Progreso,Racing,2026-09-26,11:00,Liga AUF,Clausura,H,2,1,Parque Abraham Paladino,,,0.0,43,W,3,False,33,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Progreso,Liverpool,2026-10-03,11:00,Liga AUF,Clausura,A,2,3,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,34,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Progreso,Peñarol,2026-10-10,18:30,Liga AUF,Clausura,A,1,1,Estadio Campeón del Siglo,,,0.0,43,D,1,False,35,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Progreso,Juventud–LP,2026-10-17,10:00,Liga AUF,Clausura,H,2,0,Parque Abraham Paladino,,,0.0,43,W,3,False,36,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,Wanderers,2026-10-25,10:00,Liga AUF,Clausura,A,1,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,37,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,Defensor,2026-11-01,10:00,Liga AUF,Clausura,H,0,2,Parque Abraham Paladino,,,0.0,43,L,0,False,38,7.0,11.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,Cerro Largo,2026-11-12,20:00,Liga AUF,Clausura,A,2,2,Estadio Municipal Arquitecto A,,,0.0,43,D,1,False,39,11.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Progreso,Torque,2026-11-19,16:30,Liga AUF,Clausura,H,1,1,Parque Abraham Paladino,,,0.0,43,D,1,False,40,7.0,,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Maldonado,2026-02-08,17:00,Liga AUF,Apertura,H,2,4,Parque Osvaldo Roberto,,,0.0,43,L,0,False,1,,6.0,,,,1.0,1.0
+Racing,Nacional,2026-02-14,20:30,Liga AUF,Apertura,A,1,1,Estadio Gran Parque Central,,,0.0,43,D,1,False,2,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,2.0
+Racing,Danubio,2026-02-21,09:45,Liga AUF,Apertura,H,4,0,Parque Osvaldo Roberto,,,0.0,43,W,3,False,3,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Racing,Albion FC,2026-02-28,09:45,Liga AUF,Apertura,A,3,1,Estadio Luis Franzini,,,0.0,43,W,3,False,4,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Boston River,2026-03-05,19:00,Sudamericana,First stage,A,0,1,,,,0.0,43,L,0,True,5,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Racing,Cerro,2026-03-08,09:45,Liga AUF,Apertura,H,1,0,Parque Osvaldo Roberto,,,0.0,43,W,3,False,6,3.0,6.0,Recuperar y jugar (≤3 d),True,0.0,2.0,5.0
+Racing,Boston River,2026-03-14,17:00,Liga AUF,Apertura,A,1,0,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,7,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Racing,Liverpool,2026-03-21,10:00,Liga AUF,Apertura,H,1,0,Parque Osvaldo Roberto,,,0.0,43,W,3,False,8,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Racing,Progreso,2026-03-26,13:00,Liga AUF,Apertura,H,1,1,Parque Osvaldo Roberto,,,0.0,43,D,1,False,9,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Racing,Peñarol,2026-03-29,19:30,Liga AUF,Apertura,A,2,1,Estadio Campeón del Siglo,,,0.0,43,W,3,False,10,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Racing,Juventud–LP,2026-04-04,10:00,Liga AUF,Apertura,H,2,1,Parque Osvaldo Roberto,,,0.0,43,W,3,False,11,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Racing,Wanderers,2026-04-12,18:30,Liga AUF,Apertura,A,2,1,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,12,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Racing,Defensor,2026-04-18,16:00,Liga AUF,Apertura,H,1,1,Parque Osvaldo Roberto,,,0.0,43,D,1,False,13,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Racing,Cerro Largo,2026-04-26,15:30,Liga AUF,Apertura,A,1,0,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,14,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Torque,2026-05-03,15:30,Liga AUF,Apertura,H,1,1,Parque Osvaldo Roberto,,,0.0,43,D,1,False,15,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Central Español,2026-05-09,18:30,Liga AUF,Apertura,A,0,2,Parque Palermo,,,0.0,43,L,0,False,16,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Racing,Cerro Largo,2026-05-17,15:00,Liga AUF,Intermedio,H,1,0,Parque Osvaldo Roberto,,,0.0,43,W,3,False,17,8.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Liverpool,2026-05-22,19:30,Liga AUF,Intermedio,A,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,18,5.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Racing,Defensor,2026-05-30,10:00,Liga AUF,Intermedio,H,0,0,Parque Osvaldo Roberto,,,0.0,43,D,1,False,19,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Racing,Central Español,2026-06-06,10:00,Liga AUF,Intermedio,A,1,1,Parque Palermo,,,0.0,43,D,1,False,20,7.0,36.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Peñarol,2026-07-12,18:30,Liga AUF,Intermedio,H,1,1,Estadio Centenario,,,0.0,43,D,1,False,21,36.0,14.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Racing,Cerro,2026-07-26,15:00,Liga AUF,Intermedio,A,0,1,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,22,14.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Racing,Boston River,2026-08-02,12:00,Liga AUF,Intermedio,H,1,0,Parque Osvaldo Roberto,,,0.0,43,W,3,False,23,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Racing,Maldonado,2026-08-10,19:00,Liga AUF,Clausura,A,2,2,Estadio Domingo Burgueño Migue,,,0.0,43,D,1,False,24,8.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Racing,Nacional,2026-08-15,16:30,Liga AUF,Clausura,H,2,0,Estadio Centenario,,,0.0,43,W,3,False,25,5.0,8.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Racing,Danubio,2026-08-23,11:00,Liga AUF,Clausura,A,0,0,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,26,8.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Albion FC,2026-08-31,15:30,Liga AUF,Clausura,H,1,0,Parque Osvaldo Roberto,,,0.0,43,W,3,False,27,8.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Oriental,2026-09-03,,Copa AUF,Grupo 4,A,2,1,,,,0.0,43,W,3,False,28,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Racing,Cerro,2026-09-06,10:00,Liga AUF,Clausura,A,0,1,Estadio Monumental Luis Trócco,,,0.0,43,L,0,False,29,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,3.0,6.0
+Racing,Central Español,2026-09-09,,Copa AUF,Grupo 4,H,2,4,,,,0.0,43,L,0,False,30,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,3.0,6.0
+Racing,Boston River,2026-09-12,13:00,Liga AUF,Clausura,H,3,2,Parque Osvaldo Roberto,,,0.0,43,W,3,False,31,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,3.0,6.0
+Racing,Juventud–LP,2026-09-17,,Copa AUF,Grupo 4,A,0,3,,,,0.0,43,L,0,False,32,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Racing,Liverpool,2026-09-20,20:00,Liga AUF,Clausura,A,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,33,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Racing,Progreso,2026-09-26,11:00,Liga AUF,Clausura,A,1,2,Parque Abraham Paladino,,,0.0,43,L,0,False,34,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,8.0
+Racing,Peñarol,2026-10-04,19:30,Liga AUF,Clausura,H,0,1,Estadio Centenario,,,0.0,43,L,0,False,35,8.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Racing,Juventud–LP,2026-10-11,11:00,Liga AUF,Clausura,A,0,2,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,36,7.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Racing,Wanderers,2026-10-17,13:00,Liga AUF,Clausura,H,3,0,Parque Osvaldo Roberto,,,0.0,43,W,3,False,37,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Racing,Defensor,2026-10-24,16:00,Liga AUF,Clausura,A,3,3,Estadio Luis Franzini,,,0.0,43,D,1,False,38,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Cerro Largo,2026-10-31,10:00,Liga AUF,Clausura,H,3,1,Parque Osvaldo Roberto,,,0.0,43,W,3,False,39,7.0,13.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Racing,Torque,2026-11-13,16:30,Liga AUF,Clausura,A,2,2,Estadio Luis Franzini,,,0.0,43,D,1,False,40,13.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Central Español,2026-11-20,16:30,Liga AUF,Clausura,H,1,0,Parque Osvaldo Roberto,,,0.0,43,W,3,False,41,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Racing,Liverpool,2026-11-27,20:30,Liga AUF,Semi-final,A,2,2,Estadio Domingo Burgueño Migue,Liverpool won a penalty shoot-out following extra time,,0.0,43,D,1,False,42,7.0,,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Torque,Peñarol,2026-02-07,20:30,Liga AUF,Apertura,A,1,3,Estadio Campeón del Siglo,,,0.0,43,L,0,False,1,,9.0,,,,1.0,1.0
+Torque,Juventud–LP,2026-02-16,21:30,Liga AUF,Apertura,H,2,2,Estadio Charrúa,,,0.0,43,D,1,False,2,9.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Torque,Wanderers,2026-02-22,09:45,Liga AUF,Apertura,A,4,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,3,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,3.0
+Torque,Defensor,2026-02-26,20:00,Liga AUF,Apertura,H,1,0,Estadio Charrúa,,,0.0,43,W,3,False,4,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Torque,Defensor,2026-03-03,19:00,Sudamericana,First stage,H,1,0,,,,0.0,43,W,3,True,5,5.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Torque,Cerro Largo,2026-03-09,18:30,Liga AUF,Apertura,A,1,0,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,6,6.0,7.0,Microciclo completo (≥6 d),True,0.0,2.0,5.0
+Torque,Liverpool,2026-03-16,20:00,Liga AUF,Apertura,A,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,7,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Torque,Central Español,2026-03-21,13:00,Liga AUF,Apertura,H,2,1,Parque Federico Omar Saroldi,,,0.0,43,W,3,False,8,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Torque,Maldonado,2026-03-24,14:00,Liga AUF,Apertura,A,0,1,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,9,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Torque,Nacional,2026-03-28,19:30,Liga AUF,Apertura,H,2,3,Estadio Charrúa,,,0.0,43,L,0,False,10,4.0,7.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Torque,Danubio,2026-04-04,15:30,Liga AUF,Apertura,A,1,1,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,11,7.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Torque,Grêmio,2026-04-08,21:30,Sudamericana,Group stage,H,1,0,,,,0.0,43,W,3,True,12,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Torque,Albion FC,2026-04-11,10:00,Liga AUF,Apertura,H,0,1,Estadio Charrúa,,,0.0,43,L,0,False,13,3.0,3.0,Recuperar y jugar (≤3 d),True,0.0,2.0,7.0
+Torque,Palestino,2026-04-14,20:30,Sudamericana,Group stage,A,2,0,,,Santiago,1341.0,570,W,3,True,14,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,3.0,7.0
+Torque,Cerro,2026-04-19,10:00,Liga AUF,Apertura,A,1,1,Estadio Monumental Luis Trócco,,,0.0,43,D,1,False,15,5.0,5.0,Microciclo corto (4-5 d),True,1341.0,2.0,7.0
+Torque,Boston River,2026-04-24,19:30,Liga AUF,Apertura,H,4,1,Estadio Charrúa,,,0.0,43,W,3,False,16,5.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Torque,Dep. Riestra,2026-04-29,19:00,Sudamericana,Group stage,A,1,2,,,Buenos Aires,210.0,25,L,0,True,17,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Torque,Racing,2026-05-03,15:30,Liga AUF,Apertura,A,1,1,Parque Osvaldo Roberto,,,0.0,43,D,1,False,18,4.0,3.0,Microciclo corto (4-5 d),True,210.0,2.0,7.0
+Torque,Palestino,2026-05-06,19:00,Sudamericana,Group stage,H,1,0,,,,0.0,43,W,3,True,19,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Torque,Progreso,2026-05-10,16:00,Liga AUF,Apertura,H,2,1,Estadio Charrúa,,,0.0,43,W,3,False,20,4.0,5.0,Microciclo corto (4-5 d),True,0.0,2.0,7.0
+Torque,Nacional,2026-05-15,20:00,Liga AUF,Intermedio,H,1,2,Estadio Charrúa,,,0.0,43,L,0,False,21,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Torque,Dep. Riestra,2026-05-19,19:00,Sudamericana,Group stage,H,4,1,,,,0.0,43,W,3,True,22,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Torque,Progreso,2026-05-23,10:00,Liga AUF,Intermedio,A,2,1,Parque Abraham Paladino,,,0.0,43,W,3,False,23,4.0,3.0,Microciclo corto (4-5 d),True,0.0,2.0,7.0
+Torque,Grêmio,2026-05-26,19:00,Sudamericana,Group stage,A,2,2,,,Porto Alegre,720.0,10,D,1,True,24,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,2.0,8.0
+Torque,Albion FC,2026-05-31,10:00,Liga AUF,Intermedio,A,2,1,Estadio Luis Franzini,,,0.0,43,W,3,False,25,5.0,6.0,Microciclo corto (4-5 d),True,720.0,2.0,7.0
+Torque,Maldonado,2026-06-06,15:00,Liga AUF,Intermedio,H,2,4,Estadio Charrúa,,,0.0,43,L,0,False,26,6.0,35.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Torque,Juventud–LP,2026-07-11,10:00,Liga AUF,Intermedio,A,3,1,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,27,35.0,13.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Torque,Danubio,2026-07-24,19:00,Liga AUF,Intermedio,H,1,0,Estadio Centenario,,,0.0,43,W,3,False,28,13.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Torque,Wanderers,2026-07-31,19:00,Liga AUF,Intermedio,H,0,2,Estadio Charrúa,,,0.0,43,L,0,False,29,7.0,12.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Torque,Tigre,2026-08-12,19:00,Sudamericana,Round of 16,A,1,0,,Leg 1 of 2,Buenos Aires,225.0,10,W,3,True,30,12.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Torque,Juventud–LP,2026-08-15,13:00,Liga AUF,Clausura,A,1,0,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,31,3.0,4.0,Recuperar y jugar (≤3 d),True,225.0,2.0,4.0
+Torque,Tigre,2026-08-19,21:30,Sudamericana,Round of 16,H,2,1,,Leg 2 of 2; Torque won,,0.0,43,W,3,True,32,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Torque,Wanderers,2026-08-23,15:00,Liga AUF,Clausura,H,5,1,Estadio Charrúa,,,0.0,43,W,3,False,33,4.0,3.0,Microciclo corto (4-5 d),True,0.0,2.0,5.0
+Torque,Peñarol,2026-08-26,,Copa AUF,Grupo 1,A,0,1,,,,0.0,43,L,0,False,34,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Torque,Defensor,2026-08-29,17:00,Liga AUF,Clausura,A,3,1,Estadio Luis Franzini,,,0.0,43,W,3,False,35,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,3.0,6.0
+Torque,Danubio,2026-09-01,,Copa AUF,Grupo 1,H,2,0,,awarded 2-0; abandoned 90+3' (pitch invasion),,0.0,43,W,3,False,36,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,3.0,7.0
+Torque,Cerro Largo,2026-09-04,19:00,Liga AUF,Clausura,H,2,1,Estadio Charrúa,,,0.0,43,W,3,False,37,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,3.0,8.0
+Torque,Cienciano,2026-09-10,19:30,Sudamericana,Quarter-finals,A,0,2,,Leg 1 of 2,Cusco,2858.0,3399,L,0,True,38,6.0,4.0,Microciclo completo (≥6 d),False,0.0,2.0,8.0
+Torque,Liverpool,2026-09-14,19:00,Liga AUF,Clausura,H,3,1,Estadio Charrúa,,,0.0,43,W,3,False,39,4.0,3.0,Microciclo corto (4-5 d),True,2858.0,2.0,8.0
+Torque,Cienciano,2026-09-17,21:30,Sudamericana,Quarter-finals,H,3,0,,Leg 2 of 2; Torque won,,0.0,43,W,3,True,40,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,8.0
+Torque,Central Español,2026-09-21,19:30,Liga AUF,Clausura,A,4,1,Parque Palermo,,,0.0,43,W,3,False,41,4.0,3.0,Microciclo corto (4-5 d),True,0.0,2.0,8.0
+Torque,Atenas,2026-09-24,,Copa AUF,Grupo 1,H,3,3,,,,0.0,43,D,1,False,42,3.0,2.0,Recuperar y jugar (≤3 d),False,0.0,2.0,8.0
+Torque,Maldonado,2026-09-26,21:30,Liga AUF,Clausura,H,0,2,Estadio Charrúa,,,0.0,43,L,0,False,43,2.0,4.0,Recuperar y jugar (≤3 d),False,0.0,3.0,8.0
+Torque,Peñarol,2026-09-30,20:00,Liga AUF,Clausura,H,1,1,Estadio Centenario,,,0.0,43,D,1,False,44,4.0,5.0,Microciclo corto (4-5 d),False,0.0,3.0,8.0
+Torque,Nacional,2026-10-05,20:00,Liga AUF,Clausura,A,0,2,Estadio Gran Parque Central,,,0.0,43,L,0,False,45,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,8.0
+Torque,Danubio,2026-10-09,17:00,Liga AUF,Clausura,H,1,0,Estadio Charrúa,,,0.0,43,W,3,False,46,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,8.0
+Torque,Atlético Mineiro,2026-10-14,19:00,Sudamericana,Semi-finals,A,0,3,,Leg 1 of 2,Belo Horizonte,2053.0,852,L,0,True,47,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,8.0
+Torque,Albion FC,2026-10-18,10:00,Liga AUF,Clausura,A,1,2,Estadio Luis Franzini,,,0.0,43,L,0,False,48,4.0,3.0,Microciclo corto (4-5 d),True,2053.0,2.0,8.0
+Torque,Atlético Mineiro,2026-10-21,19:00,Sudamericana,Semi-finals,H,2,0,,Leg 2 of 2; Atlético Mineiro won,,0.0,43,W,3,True,49,3.0,4.0,Recuperar y jugar (≤3 d),False,0.0,2.0,8.0
+Torque,Cerro,2026-10-25,13:00,Liga AUF,Clausura,H,3,1,Estadio Luis Franzini,,,0.0,43,W,3,False,50,4.0,2.0,Microciclo corto (4-5 d),True,0.0,2.0,7.0
+Torque,Peñarol,2026-10-27,,Copa AUF,Segunda fase,A,2,0,,,,0.0,43,W,3,False,51,2.0,5.0,Recuperar y jugar (≤3 d),False,0.0,3.0,8.0
+Torque,Boston River,2026-11-01,13:00,Liga AUF,Clausura,A,2,1,Estadio Campeones Olímpicos,,,0.0,43,W,3,False,52,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,8.0
+Torque,Libertad,2026-11-05,,Copa AUF,Octavos,A,6,0,,,,0.0,43,W,3,False,53,4.0,5.0,Microciclo corto (4-5 d),False,0.0,2.0,8.0
+Torque,Boston River,2026-11-10,,Copa AUF,Cuartos,A,2,1,,,,0.0,43,W,3,False,54,5.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,8.0
+Torque,Racing,2026-11-13,16:30,Liga AUF,Clausura,H,2,2,Estadio Luis Franzini,,,0.0,43,D,1,False,55,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,8.0
+Torque,Progreso,2026-11-19,16:30,Liga AUF,Clausura,A,1,1,Parque Abraham Paladino,,,0.0,43,D,1,False,56,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,7.0
+Torque,Nacional,2026-11-26,,Copa AUF,Semifinal,A,0,1,,in Durazno,,0.0,43,L,0,False,57,7.0,,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Wanderers,Defensor,2026-02-06,21:30,Liga AUF,Apertura,H,1,1,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,1,,7.0,,,,1.0,1.0
+Wanderers,Cerro Largo,2026-02-13,19:00,Liga AUF,Apertura,A,2,1,Estadio Municipal Arquitecto A,,,0.0,43,W,3,False,2,7.0,9.0,Microciclo completo (≥6 d),False,0.0,1.0,2.0
+Wanderers,Torque,2026-02-22,09:45,Liga AUF,Apertura,H,0,4,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,3,9.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Wanderers,Central Español,2026-02-28,20:00,Liga AUF,Apertura,A,1,0,Parque Palermo,,,0.0,43,W,3,False,4,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Wanderers,Maldonado,2026-03-06,20:00,Liga AUF,Apertura,H,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,5,6.0,7.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Wanderers,Nacional,2026-03-13,20:00,Liga AUF,Apertura,A,0,2,Estadio Gran Parque Central,,,0.0,43,L,0,False,6,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Wanderers,Danubio,2026-03-21,16:00,Liga AUF,Apertura,H,2,1,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,7,8.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Wanderers,Albion FC,2026-03-25,14:00,Liga AUF,Apertura,A,1,2,Estadio Luis Franzini,,,0.0,43,L,0,False,8,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Wanderers,Cerro,2026-03-28,16:00,Liga AUF,Apertura,H,3,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,9,3.0,6.0,Recuperar y jugar (≤3 d),False,0.0,2.0,5.0
+Wanderers,Boston River,2026-04-03,17:00,Liga AUF,Apertura,A,1,4,Estadio Campeones Olímpicos,,,0.0,43,L,0,False,10,6.0,9.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Wanderers,Racing,2026-04-12,18:30,Liga AUF,Apertura,H,1,2,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,11,9.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Wanderers,Progreso,2026-04-18,13:00,Liga AUF,Apertura,A,1,2,Parque Abraham Paladino,,,0.0,43,L,0,False,12,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Wanderers,Peñarol,2026-04-26,19:00,Liga AUF,Apertura,H,1,0,Estadio Centenario,,,0.0,43,W,3,False,13,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Wanderers,Juventud–LP,2026-05-02,12:30,Liga AUF,Apertura,A,1,2,Estadio Municipal Parque Artig,,,0.0,43,L,0,False,14,6.0,6.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Wanderers,Liverpool,2026-05-08,19:30,Liga AUF,Apertura,H,1,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,15,6.0,9.0,Microciclo completo (≥6 d),False,0.0,2.0,5.0
+Wanderers,Albion FC,2026-05-17,18:00,Liga AUF,Intermedio,A,0,0,Estadio Luis Franzini,,,0.0,43,D,1,False,16,9.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Wanderers,Maldonado,2026-05-24,15:00,Liga AUF,Intermedio,H,1,1,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,17,7.0,7.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Wanderers,Juventud–LP,2026-05-31,15:00,Liga AUF,Intermedio,A,5,2,Estadio Municipal Parque Artig,,,0.0,43,W,3,False,18,7.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Wanderers,Danubio,2026-06-05,19:00,Liga AUF,Intermedio,H,0,0,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,19,5.0,36.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Wanderers,Progreso,2026-07-11,18:00,Liga AUF,Intermedio,H,2,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,20,36.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,1.0
+Wanderers,Nacional,2026-07-17,19:30,Liga AUF,Intermedio,A,2,1,Estadio Gran Parque Central,,,0.0,43,W,3,False,21,6.0,14.0,Microciclo completo (≥6 d),False,0.0,2.0,2.0
+Wanderers,Torque,2026-07-31,19:00,Liga AUF,Intermedio,A,2,0,Estadio Charrúa,,,0.0,43,W,3,False,22,14.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,3.0
+Wanderers,Peñarol,2026-08-05,20:00,Liga AUF,Intermedio — Final,A,1,5,Estadio Centenario,,,0.0,43,L,0,False,23,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Wanderers,Defensor,2026-08-09,15:00,Liga AUF,Clausura,A,1,0,Estadio Luis Franzini,,,0.0,43,W,3,False,24,4.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,4.0
+Wanderers,Cerro Largo,2026-08-15,19:30,Liga AUF,Clausura,H,1,1,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,25,6.0,8.0,Microciclo completo (≥6 d),False,0.0,2.0,4.0
+Wanderers,Torque,2026-08-23,15:00,Liga AUF,Clausura,A,1,5,Estadio Charrúa,,,0.0,43,L,0,False,26,8.0,5.0,Microciclo completo (≥6 d),False,0.0,1.0,5.0
+Wanderers,Central Español,2026-08-28,19:00,Liga AUF,Clausura,H,3,0,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,27,5.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Wanderers,Cerro,2026-09-01,,Copa AUF,Grupo 3,H,1,1,,,,0.0,43,D,1,False,28,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Wanderers,Maldonado,2026-09-05,18:00,Liga AUF,Clausura,A,0,2,Estadio Domingo Burgueño Migue,,,0.0,43,L,0,False,29,4.0,4.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Wanderers,Maldonado,2026-09-09,,Copa AUF,Grupo 3,A,1,4,,points awarded to Wanderers (ineligible player),,0.0,43,L,0,False,30,4.0,3.0,Microciclo corto (4-5 d),False,0.0,2.0,6.0
+Wanderers,Nacional,2026-09-12,16:30,Liga AUF,Clausura,H,1,1,Parque Alfredo Víctor Viera,,,0.0,43,D,1,False,31,3.0,8.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Wanderers,Danubio,2026-09-20,13:00,Liga AUF,Clausura,A,1,1,Estadio Jardines del Hipódromo,,,0.0,43,D,1,False,32,8.0,3.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Wanderers,Cerrito,2026-09-23,,Copa AUF,Grupo 3,H,1,3,,,,0.0,43,L,0,False,33,3.0,5.0,Recuperar y jugar (≤3 d),False,0.0,2.0,7.0
+Wanderers,Albion FC,2026-09-28,20:00,Liga AUF,Clausura,H,2,1,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,34,5.0,6.0,Microciclo corto (4-5 d),False,0.0,2.0,7.0
+Wanderers,Cerro,2026-10-04,16:00,Liga AUF,Clausura,A,2,0,Estadio Monumental Luis Trócco,,,0.0,43,W,3,False,35,6.0,3.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Wanderers,Cerrito,2026-10-07,,Copa AUF,Segunda fase,A,2,2,,Wanderers won 4-3 pen,,0.0,43,D,1,False,36,3.0,3.0,Recuperar y jugar (≤3 d),False,0.0,2.0,6.0
+Wanderers,Boston River,2026-10-10,15:00,Liga AUF,Clausura,H,1,3,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,37,3.0,7.0,Recuperar y jugar (≤3 d),False,0.0,3.0,6.0
+Wanderers,Racing,2026-10-17,13:00,Liga AUF,Clausura,A,0,3,Parque Osvaldo Roberto,,,0.0,43,L,0,False,38,7.0,8.0,Microciclo completo (≥6 d),False,0.0,1.0,7.0
+Wanderers,Progreso,2026-10-25,10:00,Liga AUF,Clausura,H,0,1,Parque Alfredo Víctor Viera,,,0.0,43,L,0,False,39,8.0,6.0,Microciclo completo (≥6 d),False,0.0,1.0,6.0
+Wanderers,Peñarol,2026-10-31,16:30,Liga AUF,Clausura,A,1,1,Parque Federico Omar Saroldi,,,0.0,43,D,1,False,40,6.0,5.0,Microciclo completo (≥6 d),False,0.0,2.0,6.0
+Wanderers,Lito,2026-11-05,,Copa AUF,Octavos,A,0,4,,,,0.0,43,L,0,False,41,5.0,11.0,Microciclo corto (4-5 d),False,0.0,2.0,5.0
+Wanderers,Juventud–LP,2026-11-16,20:00,Liga AUF,Clausura,H,2,1,Parque Alfredo Víctor Viera,,,0.0,43,W,3,False,42,11.0,4.0,Microciclo completo (≥6 d),False,0.0,1.0,4.0
+Wanderers,Liverpool,2026-11-20,16:30,Liga AUF,Clausura,A,2,0,Estadio Luis Franzini,,,0.0,43,W,3,False,43,4.0,,Microciclo corto (4-5 d),False,0.0,2.0,5.0

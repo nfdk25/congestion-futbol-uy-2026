@@ -1,0 +1,301 @@
+date|time|round|gw|home|score|away|venue|notes
+2026-02-06|19:00|Apertura|1|Albion FC|1–2|Liverpool|Estadio Luis Franzini|
+2026-02-06|21:30|Apertura|1|Wanderers|1–1|Defensor|Parque Alfredo Víctor Viera|
+2026-02-07|17:00|Apertura|1|Progreso|0–3|Central Español|Parque Abraham Paladino|
+2026-02-07|20:30|Apertura|1|Peñarol|3–1|Torque|Estadio Campeón del Siglo|
+2026-02-08|09:45|Apertura|1|Juventud–LP|0–1|Cerro Largo|Estadio Municipal Parque Artig|
+2026-02-08|17:00|Apertura|1|Racing|2–4|Maldonado|Parque Osvaldo Roberto|
+2026-02-08|20:30|Apertura|1|Boston River|1–2|Nacional|Estadio Campeones Olímpicos|
+2026-02-09|20:00|Apertura|1|Cerro|0–1|Danubio|Estadio Monumental Luis Trócco|
+2026-02-13|19:00|Apertura|2|Cerro Largo|1–2|Wanderers|Estadio Municipal Arquitecto A|
+2026-02-13|21:30|Apertura|2|Liverpool|1–2|Defensor|Parque Alfredo Víctor Viera|
+2026-02-14|17:00|Apertura|2|Maldonado|2–0|Progreso|Estadio Domingo Burgueño Migue|
+2026-02-14|20:30|Apertura|2|Nacional|1–1|Racing|Estadio Gran Parque Central|
+2026-02-15|17:00|Apertura|2|Danubio|2–0|Boston River|Estadio Jardines del Hipódromo|
+2026-02-15|20:30|Apertura|2|Central Español|2–1|Peñarol|Estadio Domingo Burgueño Migue|
+2026-02-16|19:00|Apertura|2|Albion FC|3–0|Cerro|Estadio Luis Franzini|
+2026-02-16|21:30|Apertura|2|Torque|2–2|Juventud–LP|Estadio Charrúa|
+2026-02-20|18:45|Apertura|3|Cerro|1–1|Liverpool|Estadio Monumental Luis Trócco|
+2026-02-20|21:30|Apertura|3|Defensor|1–0|Cerro Largo|Estadio Luis Franzini|
+2026-02-21|09:45|Apertura|3|Racing|4–0|Danubio|Parque Osvaldo Roberto|
+2026-02-21|17:00|Apertura|3|Boston River|0–0|Albion FC|Estadio Campeones Olímpicos|
+2026-02-21|20:30|Apertura|3|Progreso|0–1|Nacional|Estadio Municipal Silvestre Oc|
+2026-02-22|09:45|Apertura|3|Wanderers|0–4|Torque|Parque Alfredo Víctor Viera|
+2026-02-22|17:00|Apertura|3|Juventud–LP|0–1|Central Español|Estadio Municipal Parque Artig|
+2026-02-22|20:30|Apertura|3|Peñarol|2–1|Maldonado|Estadio Campeón del Siglo|
+2026-02-26|20:00|Apertura|4|Torque|1–0|Defensor|Estadio Charrúa|
+2026-02-27|20:00|Apertura|4|Cerro|1–1|Boston River|Estadio Monumental Luis Trócco|
+2026-02-28|09:45|Apertura|4|Albion FC|1–3|Racing|Estadio Luis Franzini|
+2026-02-28|17:00|Apertura|4|Danubio|2–2|Progreso|Estadio Jardines del Hipódromo|
+2026-02-28|20:00|Apertura|4|Central Español|0–1|Wanderers|Parque Palermo|
+2026-03-01|09:45|Apertura|4|Liverpool|2–0|Cerro Largo|Parque Alfredo Víctor Viera|
+2026-03-01|19:30|Apertura|4|Nacional|0–1|Peñarol|Estadio Gran Parque Central|
+2026-03-02|20:00|Apertura|4|Maldonado|2–1|Juventud–LP|Estadio Domingo Burgueño Migue|
+2026-03-06|20:00|Apertura|5|Wanderers|0–0|Maldonado|Parque Alfredo Víctor Viera|
+2026-03-07|17:00|Apertura|5|Progreso|2–2|Albion FC|Parque Abraham Paladino|
+2026-03-07|20:30|Apertura|5|Peñarol|1–1|Danubio|Estadio Campeón del Siglo|
+2026-03-08|09:45|Apertura|5|Racing|1–0|Cerro|Parque Osvaldo Roberto|
+2026-03-08|17:00|Apertura|5|Juventud–LP|3–1|Nacional|Estadio Municipal Parque Artig|
+2026-03-08|20:00|Apertura|5|Defensor|0–0|Central Español|Estadio Luis Franzini|
+2026-03-09|18:30|Apertura|5|Cerro Largo|0–1|Torque|Estadio Municipal Arquitecto A|
+2026-03-09|21:30|Apertura|5|Boston River|0–1|Liverpool|Estadio Campeones Olímpicos|
+2026-03-13|20:00|Apertura|6|Nacional|2–0|Wanderers|Estadio Gran Parque Central|
+2026-03-14|10:00|Apertura|6|Cerro|0–1|Progreso|Estadio Monumental Luis Trócco|
+2026-03-14|17:00|Apertura|6|Boston River|0–1|Racing|Estadio Campeones Olímpicos|
+2026-03-14|20:30|Apertura|6|Albion FC|0–1|Peñarol|Estadio Centenario|
+2026-03-15|10:00|Apertura|6|Central Español|1–3|Cerro Largo|Parque Palermo|
+2026-03-15|17:00|Apertura|6|Maldonado|1–0|Defensor|Estadio Domingo Burgueño Migue|
+2026-03-16|17:00|Apertura|6|Danubio|4–1|Juventud–LP|Estadio Jardines del Hipódromo|
+2026-03-16|20:00|Apertura|6|Liverpool|0–0|Torque|Parque Alfredo Víctor Viera|
+2026-03-20|18:00|Apertura|7|Cerro Largo|3–1|Maldonado|Estadio Municipal Arquitecto A|
+2026-03-20|21:30|Apertura|7|Defensor|2–1|Nacional|Estadio Luis Franzini|
+2026-03-21|10:00|Apertura|7|Racing|1–0|Liverpool|Parque Osvaldo Roberto|
+2026-03-21|13:00|Apertura|7|Torque|2–1|Central Español|Parque Federico Omar Saroldi|
+2026-03-21|16:00|Apertura|7|Wanderers|2–1|Danubio|Parque Alfredo Víctor Viera|
+2026-03-21|19:30|Apertura|7|Peñarol|3–1|Cerro|Estadio Campeón del Siglo|
+2026-03-22|10:00|Apertura|7|Juventud–LP|0–1|Albion FC|Estadio Municipal Parque Artig|
+2026-03-22|16:00|Apertura|7|Progreso|0–1|Boston River|Parque Abraham Paladino|
+2026-03-24|14:00|Apertura|8|Maldonado|1–0|Torque|Estadio Domingo Burgueño Migue|
+2026-03-24|17:00|Apertura|8|Liverpool|3–3|Central Español|Parque Alfredo Víctor Viera|
+2026-03-24|20:30|Apertura|8|Nacional|3–0|Cerro Largo|Estadio Gran Parque Central|
+2026-03-25|14:00|Apertura|8|Albion FC|2–1|Wanderers|Estadio Luis Franzini|
+2026-03-25|17:00|Apertura|8|Cerro|1–0|Juventud–LP|Estadio Monumental Luis Trócco|
+2026-03-25|20:30|Apertura|8|Boston River|0–2|Peñarol|Estadio Campeones Olímpicos|
+2026-03-26|13:00|Apertura|8|Racing|1–1|Progreso|Parque Osvaldo Roberto|
+2026-03-26|16:00|Apertura|8|Danubio|0–0|Defensor|Estadio Jardines del Hipódromo|
+2026-03-28|16:00|Apertura|9|Wanderers|3–0|Cerro|Parque Alfredo Víctor Viera|
+2026-03-28|19:30|Apertura|9|Torque|2–3|Nacional|Estadio Charrúa|
+2026-03-29|19:30|Apertura|9|Peñarol|1–2|Racing|Estadio Campeón del Siglo|
+2026-03-30|15:00|Apertura|9|Juventud–LP|1–2|Boston River|Estadio Municipal Parque Artig|
+2026-03-30|20:15|Apertura|9|Cerro Largo|2–0|Danubio|Estadio Municipal Arquitecto A|
+2026-03-30|21:00|Apertura|9|Central Español|2–1|Maldonado|Parque Palermo|
+2026-03-31|11:00|Apertura|9|Progreso|3–3|Liverpool|Parque Abraham Paladino|
+2026-03-31|19:00|Apertura|9|Defensor|1–1|Albion FC|Estadio Luis Franzini|
+2026-04-03|17:00|Apertura|10|Boston River|4–1|Wanderers|Estadio Campeones Olímpicos|
+2026-04-03|20:30|Apertura|10|Nacional|0–1|Central Español|Estadio Gran Parque Central|
+2026-04-04|10:00|Apertura|10|Racing|2–1|Juventud–LP|Parque Osvaldo Roberto|
+2026-04-04|15:30|Apertura|10|Danubio|1–1|Torque|Estadio Jardines del Hipódromo|
+2026-04-04|19:00|Apertura|10|Progreso|0–2|Peñarol|Estadio Centenario|
+2026-04-05|10:00|Apertura|10|Albion FC|2–2|Cerro Largo|Estadio Luis Franzini|
+2026-04-05|15:30|Apertura|10|Cerro|1–0|Defensor|Estadio Monumental Luis Trócco|
+2026-04-05|18:30|Apertura|10|Liverpool|0–2|Maldonado|Parque Alfredo Víctor Viera|
+2026-04-10|20:00|Apertura|11|Cerro Largo|1–1|Cerro|Estadio Municipal Arquitecto A|
+2026-04-11|10:00|Apertura|11|Torque|0–1|Albion FC|Estadio Charrúa|
+2026-04-11|15:30|Apertura|11|Defensor|2–0|Boston River|Estadio Luis Franzini|
+2026-04-11|19:00|Apertura|11|Maldonado|4–2|Nacional|Estadio Domingo Burgueño Migue|
+2026-04-12|10:00|Apertura|11|Central Español|2–2|Danubio|Parque Palermo|
+2026-04-12|15:30|Apertura|11|Juventud–LP|1–0|Progreso|Estadio Municipal Parque Artig|
+2026-04-12|18:30|Apertura|11|Wanderers|1–2|Racing|Parque Alfredo Víctor Viera|
+2026-04-13|20:00|Apertura|11|Peñarol|0–2|Liverpool|Estadio Campeón del Siglo|
+2026-04-17|20:00|Apertura|12|Albion FC|6–1|Central Español|Estadio Luis Franzini|
+2026-04-18|13:00|Apertura|12|Progreso|2–1|Wanderers|Parque Abraham Paladino|
+2026-04-18|16:00|Apertura|12|Racing|1–1|Defensor|Parque Osvaldo Roberto|
+2026-04-19|10:00|Apertura|12|Cerro|1–1|Torque|Estadio Monumental Luis Trócco|
+2026-04-19|16:00|Apertura|12|Danubio|1–1|Maldonado|Estadio Jardines del Hipódromo|
+2026-04-19|19:30|Apertura|12|Liverpool|1–3|Nacional|Estadio Centenario|
+2026-04-20|17:00|Apertura|12|Boston River|1–0|Cerro Largo|Estadio Campeones Olímpicos|
+2026-04-20|20:30|Apertura|12|Peñarol|2–2|Juventud–LP|Estadio Campeón del Siglo|
+2026-04-24|19:30|Apertura|13|Torque|4–1|Boston River|Estadio Charrúa|
+2026-04-25|12:00|Apertura|13|Juventud–LP|1–1|Liverpool|Estadio Municipal Parque Artig|
+2026-04-25|15:30|Apertura|13|Maldonado|1–2|Albion FC|Estadio Domingo Burgueño Migue|
+2026-04-25|19:00|Apertura|13|Nacional|1–2|Danubio|Estadio Gran Parque Central|
+2026-04-26|10:00|Apertura|13|Central Español|3–1|Cerro|Parque Palermo|
+2026-04-26|15:30|Apertura|13|Cerro Largo|0–1|Racing|Estadio Municipal Arquitecto A|
+2026-04-26|19:00|Apertura|13|Wanderers|1–0|Peñarol|Estadio Centenario|
+2026-04-27|19:30|Apertura|13|Defensor|1–0|Progreso|Estadio Luis Franzini|
+2026-05-02|12:30|Apertura|14|Juventud–LP|2–1|Wanderers|Estadio Municipal Parque Artig|
+2026-05-02|15:30|Apertura|14|Cerro|0–1|Maldonado|Estadio Monumental Luis Trócco|
+2026-05-02|18:30|Apertura|14|Liverpool|3–0|Danubio|Parque Alfredo Víctor Viera|
+2026-05-03|09:30|Apertura|14|Progreso|0–1|Cerro Largo|Parque Abraham Paladino|
+2026-05-03|12:00|Apertura|14|Boston River|2–1|Central Español|Estadio Campeones Olímpicos|
+2026-05-03|15:30|Apertura|14|Racing|1–1|Torque|Parque Osvaldo Roberto|
+2026-05-03|20:00|Apertura|14|Albion FC|3–2|Nacional|Estadio Centenario|
+2026-05-04|19:30|Apertura|14|Peñarol|1–1|Defensor|Estadio Campeón del Siglo|
+2026-05-08|19:30|Apertura|15|Wanderers|1–0|Liverpool|Parque Alfredo Víctor Viera|
+2026-05-09|15:30|Apertura|15|Danubio|0–1|Albion FC|Estadio Jardines del Hipódromo|
+2026-05-09|18:30|Apertura|15|Central Español|2–0|Racing|Parque Palermo|
+2026-05-10|11:00|Apertura|15|Defensor|1–2|Juventud–LP|Estadio Luis Franzini|
+2026-05-10|16:00|Apertura|15|Torque|2–1|Progreso|Estadio Charrúa|
+2026-05-10|19:30|Apertura|15|Nacional|4–0|Cerro|Estadio Gran Parque Central|
+2026-05-11|17:00|Apertura|15|Maldonado|2–1|Boston River|Estadio Domingo Burgueño Migue|
+2026-05-11|20:30|Apertura|15|Cerro Largo|2–3|Peñarol|Estadio Municipal Arquitecto A|
+2026-05-15|20:00|Intermedio|1|Torque|1–2|Nacional|Estadio Charrúa|
+2026-05-16|12:00|Intermedio|1|Boston River|4–1|Cerro|Estadio Campeones Olímpicos|
+2026-05-16|15:00|Intermedio|1|Juventud–LP|2–0|Progreso|Estadio Municipal Parque Artig|
+2026-05-16|18:30|Intermedio|1|Peñarol|2–1|Liverpool|Estadio Campeón del Siglo|
+2026-05-17|10:00|Intermedio|1|Central Español|2–1|Defensor|Parque Palermo|
+2026-05-17|15:00|Intermedio|1|Racing|1–0|Cerro Largo|Parque Osvaldo Roberto|
+2026-05-17|18:00|Intermedio|1|Albion FC|0–0|Wanderers|Estadio Luis Franzini|
+2026-05-18|18:30|Intermedio|1|Maldonado|3–1|Danubio|Estadio Domingo Burgueño Migue|
+2026-05-22|19:30|Intermedio|2|Liverpool|0–0|Racing|Parque Alfredo Víctor Viera|
+2026-05-23|10:00|Intermedio|2|Progreso|1–2|Torque|Parque Abraham Paladino|
+2026-05-23|15:00|Intermedio|2|Cerro Largo|3–0|Boston River|Estadio Municipal Arquitecto A|
+2026-05-23|18:30|Intermedio|2|Nacional|1–0|Albion FC|Estadio Gran Parque Central|
+2026-05-24|10:00|Intermedio|2|Cerro|1–0|Central Español|Parque Capurro|
+2026-05-24|15:00|Intermedio|2|Wanderers|1–1|Maldonado|Parque Alfredo Víctor Viera|
+2026-05-24|18:30|Intermedio|2|Defensor|0–2|Peñarol|Estadio Luis Franzini|
+2026-05-29|19:30|Intermedio|3|Cerro Largo|2–0|Cerro|Estadio Municipal Arquitecto A|
+2026-05-30|10:00|Intermedio|3|Racing|0–0|Defensor|Parque Osvaldo Roberto|
+2026-05-30|15:00|Intermedio|3|Danubio|1–2|Progreso|Estadio Jardines del Hipódromo|
+2026-05-31|10:00|Intermedio|3|Albion FC|1–2|Torque|Estadio Luis Franzini|
+2026-05-31|15:00|Intermedio|3|Juventud–LP|2–5|Wanderers|Estadio Municipal Parque Artig|
+2026-05-31|18:30|Intermedio|3|Maldonado|3–0|Nacional|Estadio Domingo Burgueño Migue|
+2026-06-01|15:00|Intermedio|3|Boston River|0–1|Liverpool|Estadio Campeones Olímpicos|
+2026-06-01|20:00|Intermedio|3|Peñarol|0–1|Central Español|Estadio Campeón del Siglo|
+2026-06-05|19:00|Intermedio|4|Wanderers|0–0|Danubio|Parque Alfredo Víctor Viera|
+2026-06-06|10:00|Intermedio|4|Central Español|1–1|Racing|Parque Palermo|
+2026-06-06|15:00|Intermedio|4|Torque|2–4|Maldonado|Estadio Charrúa|
+2026-06-06|18:30|Intermedio|4|Nacional|2–1|Juventud–LP|Estadio Gran Parque Central|
+2026-06-07|10:00|Intermedio|4|Progreso|1–2|Albion FC|Parque Abraham Paladino|
+2026-06-07|15:00|Intermedio|4|Cerro|0–1|Peñarol|Estadio Monumental Luis Trócco|
+2026-06-07|18:30|Intermedio|4|Defensor|1–1|Boston River|Estadio Luis Franzini|
+2026-06-08|19:00|Intermedio|4|Liverpool|0–0|Cerro Largo|Parque Alfredo Víctor Viera|
+2026-07-05|14:00|Intermedio|2|Danubio|1–1|Juventud–LP|Estadio Jardines del Hipódromo|
+2026-07-10|19:00|Intermedio|5|Maldonado|1–1|Albion FC|Estadio Domingo Burgueño Migue|
+2026-07-11|10:00|Intermedio|5|Juventud–LP|1–3|Torque|Estadio Municipal Parque Artig|
+2026-07-11|15:00|Intermedio|5|Danubio|0–0|Nacional|Estadio Jardines del Hipódromo|
+2026-07-11|18:00|Intermedio|5|Wanderers|2–0|Progreso|Parque Alfredo Víctor Viera|
+2026-07-12|12:00|Intermedio|5|Liverpool|1–2|Cerro|Parque Alfredo Víctor Viera|
+2026-07-12|15:00|Intermedio|5|Boston River|0–0|Central Español|Estadio Campeones Olímpicos|
+2026-07-12|18:30|Intermedio|5|Racing|1–1|Peñarol|Estadio Centenario|
+2026-07-13|19:00|Intermedio|5|Cerro Largo|1–1|Defensor|Estadio Municipal Arquitecto A|
+2026-07-17|15:00|Intermedio|6|Albion FC|0–1|Juventud–LP|Estadio Luis Franzini|
+2026-07-17|19:30|Intermedio|6|Nacional|1–2|Wanderers|Estadio Gran Parque Central|
+2026-07-18|12:30|Intermedio|6|Progreso|1–0|Maldonado|Parque Abraham Paladino|
+2026-07-18|16:00|Intermedio|6|Peñarol|3–0|Boston River|Estadio Campeón del Siglo|
+2026-07-24|19:00|Intermedio|6|Torque|1–0|Danubio|Estadio Centenario|
+2026-07-25|15:00|Intermedio|6|Central Español|0–1|Cerro Largo|Parque Palermo|
+2026-07-25|18:00|Intermedio|6|Defensor|1–2|Liverpool|Estadio Luis Franzini|
+2026-07-26|15:00|Intermedio|6|Cerro|1–0|Racing|Estadio Monumental Luis Trócco|
+2026-07-31|19:00|Intermedio|7|Torque|0–2|Wanderers|Estadio Charrúa|
+2026-08-01|12:00|Intermedio|7|Albion FC|2–2|Danubio|Estadio Luis Franzini|
+2026-08-01|15:00|Intermedio|7|Maldonado|0–0|Juventud–LP|Estadio Domingo Burgueño Migue|
+2026-08-01|18:30|Intermedio|7|Peñarol|3–0|Cerro Largo|Estadio Campeón del Siglo|
+2026-08-02|12:00|Intermedio|7|Racing|1–0|Boston River|Parque Osvaldo Roberto|
+2026-08-02|15:00|Intermedio|7|Central Español|0–0|Liverpool|Parque Palermo|
+2026-08-02|18:30|Intermedio|7|Nacional|2–1|Progreso|Estadio Gran Parque Central|
+2026-08-03|19:00|Intermedio|7|Defensor|2–1|Cerro|Estadio Luis Franzini|
+2026-08-05|20:00|Intermedio — Final||Peñarol|5–1|Wanderers|Estadio Centenario|
+2026-08-07|19:00|Clausura|1|Cerro Largo|1–1|Juventud–LP|Estadio Municipal Arquitecto A|
+2026-08-08|11:00|Clausura|1|Central Español|1–0|Progreso|Parque Palermo|
+2026-08-08|15:00|Clausura|1|Liverpool|1–0|Albion FC|Parque Alfredo Víctor Viera|
+2026-08-09|11:00|Clausura|1|Danubio|0–1|Cerro|Estadio Jardines del Hipódromo|
+2026-08-09|15:00|Clausura|1|Defensor|0–1|Wanderers|Estadio Luis Franzini|
+2026-08-09|18:30|Clausura|1|Nacional|1–2|Boston River|Estadio Gran Parque Central|
+2026-08-10|19:00|Clausura|1|Maldonado|2–2|Racing|Estadio Domingo Burgueño Migue|
+2026-08-14|19:00|Clausura|2|Boston River|0–0|Danubio|Estadio Campeones Olímpicos|
+2026-08-15|10:00|Clausura|2|Cerro|2–1|Albion FC|Estadio Monumental Luis Trócco|
+2026-08-15|13:00|Clausura|2|Juventud–LP|0–1|Torque|Estadio Municipal Parque Artig|
+2026-08-15|16:30|Clausura|2|Racing|2–0|Nacional|Estadio Centenario|
+2026-08-15|19:30|Clausura|2|Wanderers|1–1|Cerro Largo|Parque Alfredo Víctor Viera|
+2026-08-16|11:00|Clausura|2|Progreso|0–2|Maldonado|Parque Abraham Paladino|
+2026-08-16|15:00|Clausura|2|Defensor|0–4|Liverpool|Estadio Luis Franzini|
+2026-08-16|18:30|Clausura|2|Peñarol|2–1|Central Español|Estadio Campeón del Siglo|
+2026-08-21|15:30|Clausura|3|Albion FC|2–3|Boston River|Estadio Luis Franzini|
+2026-08-21|19:00|Clausura|3|Liverpool|4–0|Cerro|Parque Alfredo Víctor Viera|
+2026-08-22|11:00|Clausura|3|Central Español|0–1|Juventud–LP|Parque Palermo|
+2026-08-22|15:00|Clausura|3|Cerro Largo|1–1|Defensor|Parque Abraham Paladino|
+2026-08-22|18:30|Clausura|3|Maldonado|0–0|Peñarol|Estadio Domingo Burgueño Migue|
+2026-08-23|11:00|Clausura|3|Danubio|0–0|Racing|Estadio Jardines del Hipódromo|
+2026-08-23|15:00|Clausura|3|Torque|5–1|Wanderers|Estadio Charrúa|
+2026-08-23|18:30|Clausura|3|Nacional|1–0|Progreso|Estadio Gran Parque Central|
+2026-08-28|19:00|Clausura|4|Wanderers|3–0|Central Español|Parque Alfredo Víctor Viera|
+2026-08-29|11:00|Clausura|4|Progreso|1–0|Danubio|Parque Abraham Paladino|
+2026-08-29|14:00|Clausura|4|Juventud–LP|2–0|Maldonado|Estadio Municipal Parque Artig|
+2026-08-29|14:00|Clausura|4|Boston River|1–1|Cerro|Parque Federico Omar Saroldi|
+2026-08-29|17:00|Clausura|4|Defensor|1–3|Torque|Estadio Luis Franzini|
+2026-08-30|15:30|Clausura|4|Peñarol|0–1|Nacional|Estadio Campeón del Siglo|
+2026-08-30|19:00|Clausura|4|Cerro Largo|1–1|Liverpool|Estadio Municipal Arquitecto A|
+2026-08-31|15:30|Clausura|4|Racing|1–0|Albion FC|Parque Osvaldo Roberto|
+2026-09-04|19:00|Clausura|5|Torque|2–1|Cerro Largo|Estadio Charrúa|
+2026-09-05|15:00|Clausura|5|Danubio|0–4|Peñarol|Estadio Jardines del Hipódromo|
+2026-09-05|18:00|Clausura|5|Maldonado|2–0|Wanderers|Estadio Domingo Burgueño Migue|
+2026-09-06|10:00|Clausura|5|Cerro|1–0|Racing|Estadio Monumental Luis Trócco|
+2026-09-06|13:00|Clausura|5|Central Español|1–1|Defensor|Parque Palermo|
+2026-09-06|16:30|Clausura|5|Nacional|2–2|Juventud–LP|Estadio Gran Parque Central|
+2026-09-06|19:30|Clausura|5|Liverpool|1–0|Boston River|Parque Alfredo Víctor Viera|
+2026-09-07|15:00|Clausura|5|Albion FC|0–1|Progreso|Estadio Luis Franzini|
+2026-09-12|13:00|Clausura|6|Racing|3–2|Boston River|Parque Osvaldo Roberto|
+2026-09-12|16:30|Clausura|6|Wanderers|1–1|Nacional|Parque Alfredo Víctor Viera|
+2026-09-12|20:00|Clausura|6|Cerro Largo|0–0|Central Español|Estadio Municipal Arquitecto A|
+2026-09-13|10:00|Clausura|6|Progreso|1–3|Cerro|Parque Abraham Paladino|
+2026-09-13|13:00|Clausura|6|Juventud–LP|1–1|Danubio|Estadio Municipal Parque Artig|
+2026-09-13|16:00|Clausura|6|Defensor|1–0|Maldonado|Estadio Luis Franzini|
+2026-09-13|19:30|Clausura|6|Peñarol|3–1|Albion FC|Estadio Centenario|
+2026-09-14|19:00|Clausura|6|Torque|3–1|Liverpool|Estadio Charrúa|
+2026-09-19|12:00|Clausura|7|Boston River|1–2|Progreso|Estadio Campeones Olímpicos|
+2026-09-19|15:30|Clausura|7|Cerro|1–2|Peñarol|Estadio Monumental Luis Trócco|
+2026-09-19|18:30|Clausura|7|Maldonado|2–0|Cerro Largo|Estadio Domingo Burgueño Migue|
+2026-09-20|10:00|Clausura|7|Albion FC|1–3|Juventud–LP|Estadio Luis Franzini|
+2026-09-20|13:00|Clausura|7|Danubio|1–1|Wanderers|Estadio Jardines del Hipódromo|
+2026-09-20|16:30|Clausura|7|Nacional|3–2|Defensor|Estadio Gran Parque Central|
+2026-09-20|20:00|Clausura|7|Liverpool|0–0|Racing|Parque Alfredo Víctor Viera|
+2026-09-21|19:30|Clausura|7|Central Español|1–4|Torque|Parque Palermo|
+2026-09-26|11:00|Clausura|8|Progreso|2–1|Racing|Parque Abraham Paladino|
+2026-09-26|15:00|Clausura|8|Cerro Largo|0–2|Nacional|Estadio Municipal Arquitecto A|
+2026-09-26|18:30|Clausura|8|Peñarol|2–1|Boston River|Estadio Centenario|
+2026-09-26|21:30|Clausura|8|Torque|0–2|Maldonado|Estadio Charrúa|
+2026-09-27|11:00|Clausura|8|Central Español|1–2|Liverpool|Parque Palermo|
+2026-09-27|15:00|Clausura|8|Juventud–LP|0–0|Cerro|Estadio Municipal Parque Artig|
+2026-09-27|18:00|Clausura|8|Defensor|1–0|Danubio|Estadio Luis Franzini|
+2026-09-28|20:00|Clausura|8|Wanderers|2–1|Albion FC|Parque Alfredo Víctor Viera|
+2026-09-30|20:00|Clausura|1|Torque|1–1|Peñarol|Estadio Centenario|
+2026-10-03|11:00|Clausura|9|Liverpool|3–2|Progreso|Parque Alfredo Víctor Viera|
+2026-10-03|15:00|Clausura|9|Albion FC|3–2|Defensor|Parque Federico Omar Saroldi|
+2026-10-03|18:00|Clausura|9|Maldonado|3–0|Central Español|Estadio Domingo Burgueño Migue|
+2026-10-04|10:00|Clausura|9|Danubio|2–1|Cerro Largo|Estadio Jardines del Hipódromo|
+2026-10-04|13:00|Clausura|9|Boston River|0–0|Juventud–LP|Estadio Campeones Olímpicos|
+2026-10-04|16:00|Clausura|9|Cerro|0–2|Wanderers|Estadio Monumental Luis Trócco|
+2026-10-04|19:30|Clausura|9|Racing|0–1|Peñarol|Estadio Centenario|
+2026-10-05|20:00|Clausura|9|Nacional|2–0|Torque|Estadio Gran Parque Central|
+2026-10-09|17:00|Clausura|10|Torque|1–0|Danubio|Estadio Charrúa|
+2026-10-09|20:00|Clausura|10|Maldonado|1–1|Liverpool|Estadio Domingo Burgueño Migue|
+2026-10-10|11:00|Clausura|10|Defensor|2–3|Cerro|Estadio Luis Franzini|
+2026-10-10|15:00|Clausura|10|Wanderers|1–3|Boston River|Parque Alfredo Víctor Viera|
+2026-10-10|18:30|Clausura|10|Peñarol|1–1|Progreso|Estadio Campeón del Siglo|
+2026-10-11|11:00|Clausura|10|Juventud–LP|2–0|Racing|Estadio Municipal Parque Artig|
+2026-10-11|15:00|Clausura|10|Cerro Largo|0–1|Albion FC|Estadio Municipal Arquitecto A|
+2026-10-11|18:30|Clausura|10|Central Español|0–1|Nacional|Estadio Centenario|
+2026-10-16|19:00|Clausura|11|Cerro|1–1|Cerro Largo|Estadio Monumental Luis Trócco|
+2026-10-17|10:00|Clausura|11|Progreso|2–0|Juventud–LP|Parque Abraham Paladino|
+2026-10-17|13:00|Clausura|11|Racing|3–0|Wanderers|Parque Osvaldo Roberto|
+2026-10-17|16:00|Clausura|11|Boston River|1–0|Defensor|Estadio Campeones Olímpicos|
+2026-10-18|10:00|Clausura|11|Albion FC|2–1|Torque|Estadio Luis Franzini|
+2026-10-18|15:00|Clausura|11|Danubio|1–0|Central Español|Estadio Jardines del Hipódromo|
+2026-10-18|18:30|Clausura|11|Liverpool|1–0|Peñarol|Parque Alfredo Víctor Viera|
+2026-10-19|20:00|Clausura|11|Nacional|3–2|Maldonado|Estadio Gran Parque Central|
+2026-10-23|20:00|Clausura|12|Juventud–LP|0–0|Peñarol|Estadio Centenario|
+2026-10-24|10:00|Clausura|12|Central Español|1–3|Albion FC|Parque Palermo|
+2026-10-24|16:00|Clausura|12|Defensor|3–3|Racing|Estadio Luis Franzini|
+2026-10-24|19:00|Clausura|12|Maldonado|2–1|Danubio|Estadio Domingo Burgueño Migue|
+2026-10-25|10:00|Clausura|12|Wanderers|0–1|Progreso|Parque Alfredo Víctor Viera|
+2026-10-25|13:00|Clausura|12|Torque|3–1|Cerro|Estadio Luis Franzini|
+2026-10-25|16:00|Clausura|12|Cerro Largo|2–0|Boston River|Estadio Municipal Arquitecto A|
+2026-10-25|19:30|Clausura|12|Nacional|0–1|Liverpool|Estadio Gran Parque Central|
+2026-10-31|10:00|Clausura|13|Racing|3–1|Cerro Largo|Parque Osvaldo Roberto|
+2026-10-31|13:00|Clausura|13|Cerro|1–2|Central Español|Estadio Monumental Luis Trócco|
+2026-10-31|16:30|Clausura|13|Peñarol|1–1|Wanderers|Parque Federico Omar Saroldi|
+2026-11-01|10:00|Clausura|13|Progreso|0–2|Defensor|Parque Abraham Paladino|
+2026-11-01|13:00|Clausura|13|Boston River|1–2|Torque|Estadio Campeones Olímpicos|
+2026-11-01|16:30|Clausura|13|Danubio|1–2|Nacional|Estadio Jardines del Hipódromo|
+2026-11-01|20:00|Clausura|13|Liverpool|2–0|Juventud–LP|Parque Alfredo Víctor Viera|
+2026-11-02|20:00|Clausura|13|Albion FC|0–0|Maldonado|Estadio Luis Franzini|
+2026-11-12|20:00|Clausura|14|Cerro Largo|2–2|Progreso|Estadio Municipal Arquitecto A|
+2026-11-13|16:30|Clausura|14|Torque|2–2|Racing|Estadio Luis Franzini|
+2026-11-14|10:00|Clausura|14|Central Español|1–0|Boston River|Parque Palermo|
+2026-11-14|16:30|Clausura|14|Maldonado|0–1|Cerro|Estadio Domingo Burgueño Migue|
+2026-11-14|20:00|Clausura|14|Nacional|1–1|Albion FC|Estadio Gran Parque Central|
+2026-11-15|16:30|Clausura|14|Danubio|1–2|Liverpool|Estadio Jardines del Hipódromo|
+2026-11-15|20:00|Clausura|14|Defensor|1–1|Peñarol|Estadio Luis Franzini|
+2026-11-16|20:00|Clausura|14|Wanderers|2–1|Juventud–LP|Parque Alfredo Víctor Viera|
+2026-11-19|16:30|Clausura|15|Boston River|1–0|Maldonado|Estadio Campeones Olímpicos|
+2026-11-19|16:30|Clausura|15|Peñarol|3–0|Cerro Largo|Estadio Campeón del Siglo|
+2026-11-19|16:30|Clausura|15|Progreso|1–1|Torque|Parque Abraham Paladino|
+2026-11-20|16:30|Clausura|15|Cerro|2–0|Nacional|Estadio Monumental Luis Trócco|
+2026-11-20|16:30|Clausura|15|Liverpool|0–2|Wanderers|Estadio Luis Franzini|
+2026-11-20|16:30|Clausura|15|Racing|1–0|Central Español|Parque Osvaldo Roberto|
+2026-11-23|16:30|Clausura|15|Juventud–LP|0–1|Defensor|Estadio Municipal Parque Artig|
+2026-11-23|19:30|Clausura|15|Albion FC|1–1|Danubio|Estadio Luis Franzini|
+2026-11-27|20:30|Semi-final||Liverpool|(4) 2–2 (2)|Racing|Estadio Domingo Burgueño Migue|Liverpool won a penalty shoot-out following extra time
+2026-12-03|20:00|Final||Liverpool|1–1|Peñarol|Parque Alfredo Víctor Viera|Leg 1 of 2
+2026-12-06|19:00|Final||Peñarol|1–0|Liverpool|Estadio Campeón del Siglo|Leg 2 of 2; Peñarol won
