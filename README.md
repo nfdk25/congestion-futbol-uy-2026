@@ -42,9 +42,9 @@ El carrusel completo para LinkedIn está en [`outputs/carrusel_congestion_futbol
 
 ## Preguntas de negocio
 
-1. **Planificación:** ¿qué porcentaje de las semanas permite días de carga alta (MD-4/MD-3) y cuántas son solo "recuperar y jugar"?
-2. **Rendimiento:** ¿el descanso corto se paga en el resultado?
-3. **Gestión del plantel:** ¿cómo distribuyen los minutos los clubes con doble competencia? ¿Quién acumula más carga de competición?
+1. **Planificación:** ¿Qué porcentaje de las semanas permite días de carga alta (MD-4/MD-3) y cuántas son solo "recuperar y jugar"?
+2. **Rendimiento:** ¿El descanso corto se paga en el resultado?
+3. **Gestión del plantel:** ¿Cómo distribuyen los minutos los clubes con doble competencia? ¿Es necesario contar con 2 planteles?
 
 ## Datos
 
@@ -72,7 +72,7 @@ El carrusel completo para LinkedIn está en [`outputs/carrusel_congestion_futbol
   - ≤3 días: *recuperar y jugar*, solo MD+1 y MD-1.
   - 4–5 días: *microciclo corto*, como máximo un estímulo.
   - ≥6 días: *microciclo completo*, con lugar para MD-4 y MD-3.
-- **Efecto en el resultado:** una fila por partido del Campeonato uruguayo, con la diferencia de gol del local como respuesta. La fuerza de cada club entra con un efecto fijo (+1 local / −1 visitante), y se agregan indicadores de descanso ≤3 días y de viaje internacional previo. "Viaje" es un partido CONMEBOL de visitante fuera de Uruguay; los cruces entre uruguayos de la primera fase de la Sudamericana no cuentan, y si se cuentan el resultado prácticamente no cambia. Errores estándar HC3.
+- **Efecto en el resultado:** los cruces entre uruguayos de la primera fase de la Sudamericana no cuentan, y si se cuentan el resultado prácticamente no cambia. Errores estándar HC3.
 - **Carga por jugador:** minutos, partidos con 60+ minutos, máximo de minutos en 7 días, partidos completos con ≤72 h de diferencia y continuidad de la alineación (jugadores que repiten 60+ minutos entre partidos consecutivos).
 - **Viajes:** distancia en línea recta desde Montevideo y altitud de cada sede CONMEBOL de visitante.
 
@@ -120,4 +120,4 @@ Para volver a extraer los datos de FBref: abrí FBref en el navegador, pegá `sr
 
 ## Autor
 
-**Néstor Fabián Domínguez**: Data Analytics, Machine Learning y BI, con formación en Contabilidad y Auditoría. Tesis en predicción de carga de entrenamiento con GPS en fútbol.
+**Néstor Fabián Domínguez**: Data Analytics, Machine Learning y BI. 
