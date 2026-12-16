@@ -6,6 +6,11 @@ Análisis de los 405 partidos oficiales (731 apariciones club-partido) de la tem
 
 > Contexto: mi tesis construye un modelo que estima la carga GPS de cada jugador **a partir de la sesión planificada**, antes de entrenar. Este proyecto mira el paso anterior: cuántos días de entrenamiento deja el calendario para planificar.
 
+<p align="center">
+  <img src="outputs/figures/fig6_torque_dos_equipos.png" width="620" alt="Torque: jugadores con 60+ minutos en cada cruce Campeonato uruguayo–Sudamericana separado por 3 días o menos. Casi no se repiten, salvo antes de la semifinal.">
+</p>
+<p align="center"><sub>Torque jugó con dos equipos: en los cruces a ≤3 días casi nadie repitió 60+ minutos, salvo la semana de la semifinal de la Sudamericana.</sub></p>
+
 ---
 
 ## Hallazgos principales
@@ -18,6 +23,22 @@ Análisis de los 405 partidos oficiales (731 apariciones club-partido) de la tem
 | **1,0 vs 7,9** | En sus 16 intervalos de ≤3 días, Torque repitió en promedio 1,0 jugador de 60+ minutos (7,9 con microciclo completo). En los 6 cruces Campeonato uruguayo–Sudamericana a ≤3 días repitió 0, 2, 1, 0, 0 y 8 (la semifinal). Jugó con dos equipos y llegó a semifinales de la Sudamericana. |
 | **Sin efecto detectable** | En el Campeonato uruguayo, jugar con ≤3 días de descanso no muestra un efecto significativo sobre la diferencia de gol, una vez controlada la fuerza de cada club (n = 292; IC 95% del efecto, −0,41 a +0,75 goles). El costo del calendario se ve en la gestión del plantel, no en la tabla. |
 | **20.694 km** | Viaje acumulado de ida de Juventud en sus partidos CONMEBOL de visitante, con 3 sedes en altura: Quito, Medellín y Cusco. |
+
+## Figuras
+
+<p align="center">
+  <img src="outputs/figures/fig1_temporada_por_club.png" width="49%" alt="Temporada 2026 por club: cada barra es un partido oficial, coloreada por los días desde el partido anterior.">
+  <img src="outputs/figures/fig2_microciclos_por_club.png" width="49%" alt="Porcentaje de intervalos entre partidos por tipo de microciclo, por club.">
+</p>
+<p align="center">
+  <img src="outputs/figures/fig3_rotacion_por_descanso.png" width="49%" alt="Jugadores que repiten 60+ minutos según los días de descanso: Torque 1,0 con 3 días o menos contra 7,9 con 6 o más.">
+  <img src="outputs/figures/fig4_torque_minutos_por_partido.png" width="49%" alt="Torque: minutos de cada jugador en cada partido de la temporada, con Sudamericana y Copa AUF marcadas.">
+</p>
+<p align="center">
+  <img src="outputs/figures/fig5_efecto_descanso_resultado.png" width="60%" alt="Efecto estimado de jugar con 3 días o menos de descanso sobre la diferencia de gol: intervalos que cruzan el cero.">
+</p>
+
+El carrusel completo para LinkedIn está en [`outputs/carrusel_congestion_futbol_uy_2026.pdf`](outputs/carrusel_congestion_futbol_uy_2026.pdf).
 
 ## Preguntas de negocio
 
