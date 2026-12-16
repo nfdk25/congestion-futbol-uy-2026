@@ -1,6 +1,6 @@
 """Carga de competición por jugador (minutos) para los clubes más exigidos.
 
-Cobertura: todas las competencias oficiales. Liga AUF + Libertadores/Sudamericana desde FBref;
+Cobertura: todas las competencias oficiales. Campeonato uruguayo + Libertadores/Sudamericana desde FBref;
 Copa AUF desde Transfermarkt y Sofascore (ver src/copa_auf.py).
 """
 import pandas as pd

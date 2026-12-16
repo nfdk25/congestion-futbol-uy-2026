@@ -13,7 +13,7 @@ Control contra Sofascore: titulares y cambios coinciden en las fichas revisadas,
 de 1-2 minutos en algunos cambios (normales entre fuentes).
 
 Los jugadores se emparejan con los de FBref por nombre normalizado dentro del mismo club.
-Los que no juegan liga ni CONMEBOL quedan con un id propio ("tm…" / "ss…").
+Los que no juegan el Campeonato uruguayo ni CONMEBOL quedan con un id propio ("tm…" / "ss…").
 """
 import re
 import unicodedata

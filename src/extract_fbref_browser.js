@@ -25,7 +25,7 @@
   const cell = (row, stat) => { const c = row.querySelector(`[data-stat="${stat}"]`); return c ? c.innerText.trim() : ''; };
   const download = (name, text) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv' })); a.download = name; a.click(); };
 
-  // 1) Calendario y resultados de la liga
+  // 1) Calendario y resultados del Campeonato uruguayo
   const sched = await get(`/en/comps/45/schedule/Liga-AUF-Uruguaya-Scores-and-Fixtures`);
   const rows = [...sched.querySelector('#sched_all').querySelectorAll('tbody tr')].filter(r => cell(r, 'date'));
   const ids = {};
@@ -66,5 +66,5 @@
     }
   }
   download('player_minutes_2026.csv', 'date|comp|team|match_id|player_id|player|pos|minutes\n' + minutes.join('\n') + '\n');
-  console.log('Listo:', liga.length, 'partidos de liga,', conmebol.length, 'de copas,', minutes.length, 'filas de minutos');
+  console.log('Listo:', liga.length, 'partidos del Campeonato uruguayo,', conmebol.length, 'de copas,', minutes.length, 'filas de minutos');
 })();

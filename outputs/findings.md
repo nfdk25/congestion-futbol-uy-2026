@@ -1,29 +1,29 @@
 # Hallazgos: congestión de calendario, fútbol uruguayo 2026
 
-- 731 filas equipo-partido de los 16 clubes de Primera (300 partidos de liga, 81 apariciones en Copa AUF, 50 partidos CONMEBOL).
+- 731 filas equipo-partido de los 16 clubes de Primera (300 partidos del Campeonato uruguayo, 81 apariciones en Copa AUF, 50 partidos CONMEBOL).
 
 ## Congestión por club
 
-| team            |   partidos |   liga |   copa_auf |   conmebol |   km_viaje_ida |   Microciclo completo (≥6 d) |   pct_completo |   Recuperar y jugar (≤3 d) |   racha_max_cortos |
-|:----------------|-----------:|-------:|-----------:|-----------:|---------------:|-----------------------------:|---------------:|---------------------------:|-------------------:|
-| Juventud–LP     |         57 |     37 |          8 |         12 |          20694 |                           20 |           35.7 |                         12 |                 12 |
-| Torque          |         57 |     37 |          7 |         13 |           7407 |                           13 |           23.2 |                         16 |                 17 |
-| Nacional        |         53 |     37 |          8 |          8 |           9850 |                           23 |           44.2 |                          8 |                  9 |
-| Boston River    |         50 |     37 |          6 |          7 |           7667 |                           19 |           38.8 |                          8 |                 16 |
-| Peñarol         |         50 |     40 |          4 |          6 |           6565 |                           20 |           40.8 |                          8 |                  9 |
-| Liverpool       |         48 |     40 |          6 |          2 |           5007 |                           27 |           57.4 |                          7 |                  4 |
-| Danubio         |         44 |     37 |          7 |          0 |              0 |                           28 |           65.1 |                          6 |                  4 |
-| Maldonado       |         43 |     37 |          6 |          0 |              0 |                           26 |           61.9 |                          2 |                  5 |
-| Wanderers       |         43 |     38 |          5 |          0 |              0 |                           26 |           61.9 |                          5 |                  5 |
-| Racing          |         42 |     38 |          3 |          1 |              0 |                           29 |           70.7 |                          7 |                  6 |
-| Albion FC       |         41 |     37 |          4 |          0 |              0 |                           29 |           72.5 |                          4 |                  3 |
-| Cerro Largo     |         41 |     37 |          4 |          0 |              0 |                           27 |           67.5 |                          1 |                  3 |
-| Central Español |         41 |     37 |          4 |          0 |              0 |                           28 |           70   |                          4 |                  6 |
-| Defensor        |         41 |     37 |          3 |          1 |              0 |                           29 |           72.5 |                          4 |                  2 |
-| Cerro           |         40 |     37 |          3 |          0 |              0 |                           28 |           71.8 |                          3 |                  4 |
-| Progreso        |         40 |     37 |          3 |          0 |              0 |                           30 |           76.9 |                          4 |                  4 |
+| team            |   partidos |   campeonato_uy |   copa_auf |   conmebol |   km_viaje_ida |   Microciclo completo (≥6 d) |   pct_completo |   Recuperar y jugar (≤3 d) |   racha_max_cortos |
+|:----------------|-----------:|----------------:|-----------:|-----------:|---------------:|-----------------------------:|---------------:|---------------------------:|-------------------:|
+| Juventud–LP     |         57 |              37 |          8 |         12 |          20694 |                           20 |           35.7 |                         12 |                 12 |
+| Torque          |         57 |              37 |          7 |         13 |           7407 |                           13 |           23.2 |                         16 |                 17 |
+| Nacional        |         53 |              37 |          8 |          8 |           9850 |                           23 |           44.2 |                          8 |                  9 |
+| Boston River    |         50 |              37 |          6 |          7 |           7667 |                           19 |           38.8 |                          8 |                 16 |
+| Peñarol         |         50 |              40 |          4 |          6 |           6565 |                           20 |           40.8 |                          8 |                  9 |
+| Liverpool       |         48 |              40 |          6 |          2 |           5007 |                           27 |           57.4 |                          7 |                  4 |
+| Danubio         |         44 |              37 |          7 |          0 |              0 |                           28 |           65.1 |                          6 |                  4 |
+| Maldonado       |         43 |              37 |          6 |          0 |              0 |                           26 |           61.9 |                          2 |                  5 |
+| Wanderers       |         43 |              38 |          5 |          0 |              0 |                           26 |           61.9 |                          5 |                  5 |
+| Racing          |         42 |              38 |          3 |          1 |              0 |                           29 |           70.7 |                          7 |                  6 |
+| Albion FC       |         41 |              37 |          4 |          0 |              0 |                           29 |           72.5 |                          4 |                  3 |
+| Cerro Largo     |         41 |              37 |          4 |          0 |              0 |                           27 |           67.5 |                          1 |                  3 |
+| Central Español |         41 |              37 |          4 |          0 |              0 |                           28 |           70   |                          4 |                  6 |
+| Defensor        |         41 |              37 |          3 |          1 |              0 |                           29 |           72.5 |                          4 |                  2 |
+| Cerro           |         40 |              37 |          3 |          0 |              0 |                           28 |           71.8 |                          3 |                  4 |
+| Progreso        |         40 |              37 |          3 |          0 |              0 |                           30 |           76.9 |                          4 |                  4 |
 
-## ¿Se paga en el resultado? (Liga AUF, diferencia de gol, efectos fijos por club)
+## ¿Se paga en el resultado? (Campeonato uruguayo, diferencia de gol, efectos fijos por club)
 
 n = 292 partidos. HC3. `short_h/short_a`: el local/visitante jugó con ≤3 días de descanso; `trip_h/trip_a`: venía de un partido internacional de visitante.
 

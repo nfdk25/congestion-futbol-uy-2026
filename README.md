@@ -2,7 +2,7 @@
 
 **¿Cuántas semanas "normales" de entrenamiento tuvo cada club de Primera, y cómo gestionaron la carga los que jugaron copa?**
 
-Análisis de los 405 partidos oficiales (731 apariciones club-partido) de la temporada 2026 de los 16 clubes de la Liga AUF Uruguaya: liga, Copa AUF Uruguay, Libertadores y Sudamericana. Incluye 3.373 registros de minutos por jugador, en todas las competencias, de los cuatro clubes con más exigencia.
+Análisis de los 405 partidos oficiales (731 apariciones club-partido) de la temporada 2026 de los 16 clubes de Primera División: Campeonato uruguayo, Copa AUF Uruguay, Libertadores y Sudamericana. Incluye 3.373 registros de minutos por jugador, en todas las competencias, de los cuatro clubes con más exigencia.
 
 > Contexto: mi tesis construye un modelo que estima la carga GPS de cada jugador **a partir de la sesión planificada**, antes de entrenar. Este proyecto mira el paso anterior: cuántos días de entrenamiento deja el calendario para planificar.
 
@@ -15,8 +15,8 @@ Análisis de los 405 partidos oficiales (731 apariciones club-partido) de la tem
 | **57 vs 40** | Torque y Juventud jugaron 57 partidos oficiales; Progreso y Cerro, 40. Son 17 partidos más (+42%). |
 | **23% vs 77%** | Solo 13 de los 56 intervalos entre partidos de Torque dejaron 6 días o más (microciclo completo). En Progreso fueron 30 de 39. |
 | **17 seguidos** | Torque encadenó 17 intervalos consecutivos sin un microciclo completo. |
-| **1,0 vs 7,9** | En sus 16 intervalos de ≤3 días, Torque repitió en promedio 1,0 jugador de 60+ minutos (7,9 con microciclo completo). En los 6 cruces liga–Sudamericana a ≤3 días repitió 0, 2, 1, 0, 0 y 8 (la semifinal). Jugó con dos equipos y llegó a semifinales de la Sudamericana. |
-| **Sin efecto detectable** | En la liga, jugar con ≤3 días de descanso no muestra un efecto significativo sobre la diferencia de gol, una vez controlada la fuerza de cada club (n = 292; IC 95% del efecto, −0,41 a +0,75 goles). El costo del calendario se ve en la gestión del plantel, no en la tabla. |
+| **1,0 vs 7,9** | En sus 16 intervalos de ≤3 días, Torque repitió en promedio 1,0 jugador de 60+ minutos (7,9 con microciclo completo). En los 6 cruces Campeonato uruguayo–Sudamericana a ≤3 días repitió 0, 2, 1, 0, 0 y 8 (la semifinal). Jugó con dos equipos y llegó a semifinales de la Sudamericana. |
+| **Sin efecto detectable** | En el Campeonato uruguayo, jugar con ≤3 días de descanso no muestra un efecto significativo sobre la diferencia de gol, una vez controlada la fuerza de cada club (n = 292; IC 95% del efecto, −0,41 a +0,75 goles). El costo del calendario se ve en la gestión del plantel, no en la tabla. |
 | **20.694 km** | Viaje acumulado de ida de Juventud en sus partidos CONMEBOL de visitante, con 3 sedes en altura: Quito, Medellín y Cusco. |
 
 ## Preguntas de negocio
@@ -29,10 +29,10 @@ Análisis de los 405 partidos oficiales (731 apariciones club-partido) de la tem
 
 | Archivo | Fuente | Contenido |
 |---|---|---|
-| `data/raw/liga_auf_2026.csv` | [FBref](https://fbref.com/en/comps/45/schedule/Liga-AUF-Uruguaya-Scores-and-Fixtures) | 300 partidos de liga con fecha, hora, sede y resultado |
+| `data/raw/liga_auf_2026.csv` | [FBref](https://fbref.com/en/comps/45/schedule/Liga-AUF-Uruguaya-Scores-and-Fixtures) | 300 partidos del Campeonato uruguayo con fecha, hora, sede y resultado |
 | `data/raw/conmebol_2026.csv` | FBref (páginas de cada club) | 50 partidos de Libertadores/Sudamericana de clubes uruguayos |
 | `data/raw/copa_auf_2026.csv` | [RSSSF](https://rsssf.org/tablesu/uru2026.html) | Copa AUF Uruguay (solo partidos con clubes de Primera) |
-| `data/raw/player_minutes_2026.csv` | FBref (fichas de partido) | Minutos por jugador y partido (liga y CONMEBOL): Torque, Juventud, Peñarol y Nacional |
+| `data/raw/player_minutes_2026.csv` | FBref (fichas de partido) | Minutos por jugador y partido (Campeonato uruguayo y CONMEBOL): Torque, Juventud, Peñarol y Nacional |
 | `data/raw/copa_auf_minutes_tm_2026.csv` | [Transfermarkt](https://www.transfermarkt.com/copa-auf-uruguay/gesamtspielplan/pokalwettbewerb/URP1/saison_id/2025) | Minutos en Copa AUF (19 fichas): titulares, cambios y expulsiones |
 | `data/raw/copa_auf_tm_matches.csv` | Transfermarkt + RSSSF | Fecha local de cada ficha (Transfermarkt muestra hora europea) |
 | `data/raw/copa_auf_minutes_sofascore_2026.csv` | Sofascore | Minutos en Copa AUF de 4 partidos que no están en Transfermarkt y de 1 ficha corregida |
@@ -51,7 +51,7 @@ Análisis de los 405 partidos oficiales (731 apariciones club-partido) de la tem
   - ≤3 días: *recuperar y jugar*, solo MD+1 y MD-1.
   - 4–5 días: *microciclo corto*, como máximo un estímulo.
   - ≥6 días: *microciclo completo*, con lugar para MD-4 y MD-3.
-- **Efecto en el resultado:** una fila por partido de liga, con la diferencia de gol del local como respuesta. La fuerza de cada club entra con un efecto fijo (+1 local / −1 visitante), y se agregan indicadores de descanso ≤3 días y de viaje internacional previo. "Viaje" es un partido CONMEBOL de visitante fuera de Uruguay; los cruces entre uruguayos de la primera fase de la Sudamericana no cuentan, y si se cuentan el resultado prácticamente no cambia. Errores estándar HC3.
+- **Efecto en el resultado:** una fila por partido del Campeonato uruguayo, con la diferencia de gol del local como respuesta. La fuerza de cada club entra con un efecto fijo (+1 local / −1 visitante), y se agregan indicadores de descanso ≤3 días y de viaje internacional previo. "Viaje" es un partido CONMEBOL de visitante fuera de Uruguay; los cruces entre uruguayos de la primera fase de la Sudamericana no cuentan, y si se cuentan el resultado prácticamente no cambia. Errores estándar HC3.
 - **Carga por jugador:** minutos, partidos con 60+ minutos, máximo de minutos en 7 días, partidos completos con ≤72 h de diferencia y continuidad de la alineación (jugadores que repiten 60+ minutos entre partidos consecutivos).
 - **Viajes:** distancia en línea recta desde Montevideo y altitud de cada sede CONMEBOL de visitante.
 

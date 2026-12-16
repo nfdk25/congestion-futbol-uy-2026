@@ -202,7 +202,7 @@ def fig_continuidad(cont: pd.DataFrame) -> None:
 
 
 def fig_torque_heatmap(pm: pd.DataFrame) -> None:
-    """Minutos por jugador y partido de Torque: el equipo de la copa y el de la liga."""
+    """Minutos por jugador y partido de Torque: el equipo de la copa y el del Campeonato uruguayo."""
     t = pm[pm["team"] == "Torque"].copy()
     matches = t[["date", "comp"]].drop_duplicates().sort_values("date").reset_index(drop=True)
     mat = t.pivot_table(index="player", columns="date", values="minutes", aggfunc="sum", fill_value=0)
@@ -255,8 +255,8 @@ def fig_torque_heatmap(pm: pd.DataFrame) -> None:
 
 
 def torque_pairs(pm: pd.DataFrame, max_days: int = 3) -> list[tuple[pd.Timestamp, pd.Timestamp]]:
-    """Pares (partido de liga, partido de Sudamericana) de Torque separados por <= max_days.
-    Para cada partido de liga se toma la Sudamericana siguiente; si no hay, la anterior."""
+    """Pares (partido del Campeonato uruguayo, partido de Sudamericana) de Torque separados por <= max_days.
+    Para cada partido del Campeonato uruguayo se toma la Sudamericana siguiente; si no hay, la anterior."""
     t = pm[pm["team"] == "Torque"][["date", "comp"]].drop_duplicates()
     sud = t.loc[t["comp"] == "Sudamericana", "date"].sort_values()
     pairs = []
@@ -269,10 +269,10 @@ def torque_pairs(pm: pd.DataFrame, max_days: int = 3) -> list[tuple[pd.Timestamp
 
 
 def fig_torque_dos_equipos(pm: pd.DataFrame) -> None:
-    """Alineaciones de Torque en cada cruce liga-Sudamericana con <=3 días: quién jugó 60+ en cada partido."""
+    """Alineaciones de Torque en cada cruce Campeonato uruguayo-Sudamericana con <=3 días: quién jugó 60+ en cada partido."""
     t = pm[pm["team"] == "Torque"]
     pairs = torque_pairs(pm)
-    cols = []                                          # (fecha, es_copa) en orden: copa | liga dentro de cada par
+    cols = []                                          # (fecha, es_copa) en orden: copa | Campeonato uruguayo dentro de cada par
     for liga, copa in pairs:                           # dentro de cada par, en orden cronológico
         cols += sorted([(copa, True), (liga, False)])
     mins = t.pivot_table(index="player", columns="date", values="minutes", aggfunc="sum", fill_value=0)

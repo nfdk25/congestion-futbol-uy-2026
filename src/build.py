@@ -1,7 +1,7 @@
 """Construye la tabla equipo-partido (una fila por club y partido) con todas las competencias 2026.
 
 Fuentes (data/raw/):
-  liga_auf_2026.csv    : FBref, Liga AUF Uruguaya 2026 (Apertura, Intermedio, Clausura y definición).
+  liga_auf_2026.csv    : FBref ("Liga AUF Uruguaya"), Campeonato uruguayo 2026 (Apertura, Intermedio, Clausura y definición).
   conmebol_2026.csv    : FBref, partidos de Libertadores y Sudamericana de clubes uruguayos.
   copa_auf_2026.csv    : RSSSF, Copa AUF Uruguay 2026 (solo partidos con clubes de Primera).
 """

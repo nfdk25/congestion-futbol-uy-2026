@@ -1,8 +1,8 @@
 """Pipeline completo: python main.py
 
-1. Construye la tabla equipo-partido 2026 (Liga AUF + CONMEBOL + Copa AUF).
+1. Construye la tabla equipo-partido 2026 (Campeonato uruguayo + CONMEBOL + Copa AUF).
 2. Mide la congestión de calendario de los 16 clubes de Primera.
-3. Estima si el descanso corto se paga en el resultado (Liga AUF).
+3. Estima si el descanso corto se paga en el resultado (Campeonato uruguayo).
 4. Mide la carga de competición por jugador en Torque, Juventud, Peñarol y Nacional.
 5. Escribe los hallazgos en outputs/findings.md.
 """
@@ -28,12 +28,12 @@ def main() -> None:
     lines = [
         "# Hallazgos: congestión de calendario, fútbol uruguayo 2026\n",
         f"- {len(tm)} filas equipo-partido de los 16 clubes de Primera "
-        f"({(tm.comp == 'Liga AUF').sum() // 2} partidos de liga, {(tm.comp == 'Copa AUF').sum()} apariciones en Copa AUF, "
+        f"({(tm.comp == 'Liga AUF').sum() // 2} partidos del Campeonato uruguayo, {(tm.comp == 'Copa AUF').sum()} apariciones en Copa AUF, "
         f"{tm.international.sum()} partidos CONMEBOL).",
         "\n## Congestión por club\n",
-        s[["partidos", "liga", "copa_auf", "conmebol", "km_viaje_ida", full, "pct_completo", short,
+        s.rename(columns={"liga": "campeonato_uy"})[["partidos", "campeonato_uy", "copa_auf", "conmebol", "km_viaje_ida", full, "pct_completo", short,
            "racha_max_cortos"]].to_markdown(),
-        "\n## ¿Se paga en el resultado? (Liga AUF, diferencia de gol, efectos fijos por club)\n",
+        "\n## ¿Se paga en el resultado? (Campeonato uruguayo, diferencia de gol, efectos fijos por club)\n",
         f"n = {pf['n']} partidos. HC3. `short_h/short_a`: el local/visitante jugó con ≤3 días de descanso; "
         "`trip_h/trip_a`: venía de un partido internacional de visitante.\n",
         mdl.to_markdown(),

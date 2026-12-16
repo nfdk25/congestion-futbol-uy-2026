@@ -1,6 +1,6 @@
-"""¿El descanso corto se paga en el resultado? Análisis sobre los partidos de Liga AUF 2026.
+"""¿El descanso corto se paga en el resultado? Análisis sobre los partidos del Campeonato uruguayo 2026.
 
-Diseño: una fila por partido de liga (perspectiva del local). Variable respuesta: diferencia de gol.
+Diseño: una fila por partido del Campeonato uruguayo (perspectiva del local). Variable respuesta: diferencia de gol.
 Controles: fuerza de cada club con un efecto fijo +1 para el local y -1 para el visitante
 (modelo tipo Bradley-Terry lineal), y la ventaja de localía queda en el intercepto.
 Variables de interés: descanso <=3 días del local y del visitante, y si el club venía
@@ -47,7 +47,7 @@ def fit_goal_diff(m: pd.DataFrame):
 
 
 def points_by_rest(tm: pd.DataFrame) -> pd.DataFrame:
-    """Puntos por partido en Liga según el descanso previo (descriptivo, todos los clubes)."""
+    """Puntos por partido en el Campeonato uruguayo según el descanso previo (descriptivo, todos los clubes)."""
     lg = tm[(tm["comp"] == "Liga AUF") & tm["rest_days"].notna()].assign(gd=lambda d: d["gf"] - d["ga"])
     return (lg.groupby("microcycle_before", observed=True)
               .agg(partidos=("points", "size"), ppp=("points", "mean"), dif_gol_media=("gd", "mean"))
