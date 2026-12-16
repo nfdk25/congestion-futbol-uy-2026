@@ -8,7 +8,7 @@ Incluye 3.373 registros de minutos por jugador, en todas las competencias, de lo
 > Contexto: mi tesis construye un modelo que estima la carga GPS de cada jugador **a partir de la sesión planificada**, antes de entrenar. Este proyecto mira el paso anterior: cuántos días de entrenamiento deja el calendario para planificar.
 
 <p align="center">
-  <img src="outputs/figures/fig6_torque_dos_equipos.png" width="620" alt="Torque: jugadores con 60+ minutos en cada cruce Campeonato uruguayo–Sudamericana separado por 3 días o menos. Casi no se repiten, salvo antes de la semifinal.">
+  <img src="https://raw.githubusercontent.com/nfdk25/congestion-futbol-uy-2026/main/outputs/figures/fig6_torque_dos_equipos.png?v=2" width="620" alt="Torque: jugadores con 60+ minutos en cada cruce Campeonato uruguayo–Sudamericana separado por 3 días o menos. Casi no se repiten, salvo antes de la semifinal.">
 </p>
 <p align="center"><sub>Torque jugó con dos equipos: en los cruces a ≤3 días casi nadie repitió 60+ minutos, salvo la semana de la semifinal de la Sudamericana.</sub></p>
 
@@ -28,8 +28,8 @@ Incluye 3.373 registros de minutos por jugador, en todas las competencias, de lo
 ## Figuras
 
 <p align="center">
-  <img src="outputs/figures/fig1_temporada_por_club.png" width="49%" alt="Temporada 2026 por club: cada barra es un partido oficial, coloreada por los días desde el partido anterior.">
-  <img src="outputs/figures/fig3_rotacion_por_descanso.png" width="49%" alt="Jugadores que repiten 60+ minutos según los días de descanso: Torque 1,0 con 3 días o menos contra 7,9 con 6 o más.">
+  <img src="https://raw.githubusercontent.com/nfdk25/congestion-futbol-uy-2026/main/outputs/figures/fig2_microciclos_por_club.png?v=2" width="49%" alt="Intervalos entre partidos de cada club según el microciclo: ≤3 días, 4-5 días y 6 días o más.">
+  <img src="https://raw.githubusercontent.com/nfdk25/congestion-futbol-uy-2026/main/outputs/figures/fig3_rotacion_por_descanso.png?v=2" width="49%" alt="Jugadores que repiten 60+ minutos según los días de descanso: Torque 1,0 con 3 días o menos contra 7,9 con 6 o más.">
 </p>
 
 ## Preguntas de negocio
